@@ -1,0 +1,23 @@
+
+["拆解台配置"]
+	#拆解物品的经验消耗倍数
+	#Range: 0.0 ~ 1.7976931348623157E308
+	uncraftingXpCostMultiplier = 1.0
+	#修复物品的经验消耗倍数
+	#Range: 0.0 ~ 1.7976931348623157E308
+	repairingXpCostMultiplier = 0.5
+	#是否允许拆解无形状配方
+	allowShapelessUncrafting = true
+	#禁用拆解功能，只保留合成功能
+	disableUncraftingOnly = false
+	#完全禁用拆解台
+	disableEntireTable = false
+	#禁用的拆解配方列表
+	disableUncraftingRecipes = []
+	#反转配方黑名单
+	reverseRecipeBlacklist = false
+	#禁用拆解的模组ID列表
+	blacklistedUncraftingModIds = []
+	#反转模组ID列表
+	flipUncraftingModIdList = false
+

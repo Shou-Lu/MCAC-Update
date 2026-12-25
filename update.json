@@ -1,0 +1,1966 @@
+{
+ "version": 1,
+ "note": "MCAC modpack manifest",
+ "files": [
+  {
+   "path": "mods/0Pack2Reload-Forge-1.20.1-1.0.1.jar",
+   "size": 8537,
+   "sha1": "5d57174a0af5248c2d683a47e95d2935a7bcdeae"
+  },
+  {
+   "path": "mods/alltheleaks-1.1.3+1.20.1-forge.jar",
+   "size": 1274165,
+   "sha1": "428d98891486f7a9e4864f7fe4fafa8223ad23d1"
+  },
+  {
+   "path": "mods/almanac-1.20.x-forge-1.0.2.jar",
+   "size": 15906,
+   "sha1": "f0b711df59cd589b088e536ca4134c5e6e73fd58"
+  },
+  {
+   "path": "mods/another_furniture-forge-1.20.1-3.0.4.jar",
+   "size": 2463633,
+   "sha1": "bffc5f4d6ae0a906222990c9d0fa8a632b2aa8ed"
+  },
+  {
+   "path": "mods/architectury-9.2.14-forge.jar",
+   "size": 580602,
+   "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4"
+  },
+  {
+   "path": "mods/Arda's Uncrafting Table 1.2 [FORGE] [1.20.1].jar",
+   "size": 176192,
+   "sha1": "b007aa533f3041e6c62e4e61e32211cd74fb4b2a"
+  },
+  {
+   "path": "mods/BadOptimizations-2.4.1-1.20.1.jar",
+   "size": 460234,
+   "sha1": "304007dcb0fb15ed1a1bc3771736470dafc5be0f"
+  },
+  {
+   "path": "mods/BandwidthOptimizer-5.10.35.170-forge-1.20.1.jar",
+   "size": 9945600,
+   "sha1": "02a035ab395ce747a4832007495c8ebe391f26be"
+  },
+  {
+   "path": "mods/BetterAdvancements-Forge-1.20.1-0.6.0.73.jar",
+   "size": 100436,
+   "sha1": "a62ed641fe95d9fea041dea8689f5a037aece597"
+  },
+  {
+   "path": "mods/Bookshelf-Forge-1.20.1-20.2.15.jar",
+   "size": 343925,
+   "sha1": "9df4908f606c6dc62a358b3e04e3fdedba59a12c"
+  },
+  {
+   "path": "mods/botarium-forge-1.20.1-2.3.4.jar",
+   "size": 157633,
+   "sha1": "a6928cb03b7c5f81900d3d3c8e8c8f6a89a51a5b"
+  },
+  {
+   "path": "mods/caelus-forge-3.2.0+1.20.1.jar",
+   "size": 40125,
+   "sha1": "fa834f140bf7dce7b67c29b46cb531f4309d3209"
+  },
+  {
+   "path": "mods/carbon-1.20.1.11.jar",
+   "size": 336947,
+   "sha1": "59c8563759bd07b1f3c7a5629a0484e3091086e9"
+  },
+  {
+   "path": "mods/celestial_1.19.4_fabric-2.0.jar",
+   "size": 201945,
+   "sha1": "a9124d8dd8773c9d3e9117d62b3d76eec2e2859c"
+  },
+  {
+   "path": "mods/Changed-m1.20.1-v0.15.7-all.jar",
+   "size": 15643579,
+   "sha1": "32901f5cc85301e79a2c0e17b23d4b3443f80261"
+  },
+  {
+   "path": "mods/ChangedAddon-m1.20.1-2.9.9-all.jar",
+   "size": 15740097,
+   "sha1": "e61bd800676e2ef325076bf794475fb428ccd9e3"
+  },
+  {
+   "path": "mods/changedextras-1.1.9.jar",
+   "size": 8069585,
+   "sha1": "6b798fcea3170b60533ea65e770ebe69d99bcda9"
+  },
+  {
+   "path": "mods/Chimes-v2.1.1-1.20.1-Forge.jar",
+   "size": 12479806,
+   "sha1": "16acabbde469a13d7d0bb348b5173785c81858f3"
+  },
+  {
+   "path": "mods/cloth-config-11.1.136-forge.jar",
+   "size": 1181413,
+   "sha1": "c65d07748acc57ceb45d53b3964368b84f34d54f"
+  },
+  {
+   "path": "mods/continuity-3.0.0+1.20.1.forge.jar",
+   "size": 1016666,
+   "sha1": "816c1bb15c3686f67143dabced87bd4811cc43d2"
+  },
+  {
+   "path": "mods/coroutil-forge-1.20.1-1.3.7.jar",
+   "size": 64187,
+   "sha1": "7f5f0b62a638b6053c95919cbe8c2bea2e0c93d0"
+  },
+  {
+   "path": "mods/createdeco-2.0.3-1.20.1-forge.jar",
+   "size": 3509013,
+   "sha1": "54c8ad5686b846310bca9e69982a455e668dede3"
+  },
+  {
+   "path": "mods/createtreadmill-1.0.2.jar",
+   "size": 253929,
+   "sha1": "9aec0fb0c770c4161d8fe51aa189b5888e040387"
+  },
+  {
+   "path": "mods/createultimine-1.20.1-forge-1.3.1.jar",
+   "size": 91048,
+   "sha1": "c996c739fee62e23895420e8212adae574160101"
+  },
+  {
+   "path": "mods/create_changed-0.5.1.jar",
+   "size": 170732,
+   "sha1": "8bf281037898b43c12b49c8023346d16182100e0"
+  },
+  {
+   "path": "mods/curios-forge-5.14.1+1.20.1.jar",
+   "size": 398066,
+   "sha1": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480"
+  },
+  {
+   "path": "mods/curios_for_ammo_box-1.20.1-1.2.0.jar",
+   "size": 38242,
+   "sha1": "8b6e570b5e1c9f24a9776cce4597bb475b134e15"
+  },
+  {
+   "path": "mods/delightlib-26.05.18-1.20-forge.jar",
+   "size": 59764,
+   "sha1": "76dadc17034ef4603f9ffb433dc01c5f770aa59d"
+  },
+  {
+   "path": "mods/DiagonalFences-v8.1.5-1.20.1-Forge.jar",
+   "size": 182476,
+   "sha1": "3c3266729f531939a9aba47e28fe910875a78755"
+  },
+  {
+   "path": "mods/do_a_barrel_roll-forge-3.5.6+1.20.1.jar",
+   "size": 625488,
+   "sha1": "08b58bfbdf20660bdc5a0c4a0b088f7d89f40a38"
+  },
+  {
+   "path": "mods/dragonlib-forge-1.20.1-beta-3.0.28.jar",
+   "size": 2619695,
+   "sha1": "9d861191d34567e0eee7e8c9a924307772b2fe84"
+  },
+  {
+   "path": "mods/easytier_go-forge-2.0.4.jar",
+   "size": 264840,
+   "sha1": "4323fcc07090f078abab7bb189a0cd7afcc73938"
+  },
+  {
+   "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
+   "size": 1320675,
+   "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f"
+  },
+  {
+   "path": "mods/EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+   "size": 66883,
+   "sha1": "0328a8350cf0a6d1c44265367a077649088b354b"
+  },
+  {
+   "path": "mods/fabric-api-0.92.6+1.11.15+1.20.1.jar",
+   "size": 3065833,
+   "sha1": "a37689ff8da8a32f82304ea4a1011873bb4c7eca"
+  },
+  {
+   "path": "mods/fabricskyboxes-0.7.3+mc1.20.1.jar",
+   "size": 207272,
+   "sha1": "31a13b9ca0a500b4caad993ec42e1199142d86d1"
+  },
+  {
+   "path": "mods/FF-forge-1.20.1-beta-0.2.1.jar",
+   "size": 6746612,
+   "sha1": "ef3776ca097058513916ed530a81f123b76e50d1"
+  },
+  {
+   "path": "mods/ftb-essentials-forge-2001.2.4.jar",
+   "size": 157732,
+   "sha1": "4f898578e3cc321397dbc59a0c44e2927000bd32"
+  },
+  {
+   "path": "mods/ftb-library-forge-2001.2.13.jar",
+   "size": 780558,
+   "sha1": "a5427d5ff07eb044144ed0b54308370d88bce17e"
+  },
+  {
+   "path": "mods/fwa+1.20.1-forge-1.3.4.jar",
+   "size": 411114,
+   "sha1": "e8f52915a99ef77e6180a97c93a18d389c458def"
+  },
+  {
+   "path": "mods/fzzy_config-0.7.6+1.20.1+forge.jar",
+   "size": 2374667,
+   "sha1": "2e9ca1c5f028c251e1bc18b9ebaa06d401c8e624"
+  },
+  {
+   "path": "mods/geckolib-forge-1.20.1-4.8.4.jar",
+   "size": 1038209,
+   "sha1": "50e1407869ef0e909e3bdda9328b8bd7db03fdc0"
+  },
+  {
+   "path": "mods/gnetum-2.5.0+1.20.1-forge.jar",
+   "size": 732296,
+   "sha1": "bbee09bbcf6500497eead39c585046a737c1866e"
+  },
+  {
+   "path": "mods/GPUTape-1.18x-1.21x-1.0.5.1.jar",
+   "size": 20295,
+   "sha1": "db4a84db628dd668e08898e42e881615d34f0629"
+  },
+  {
+   "path": "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+   "size": 532063,
+   "sha1": "9eacd407b7dea636d375dc47335d92f616484ea2"
+  },
+  {
+   "path": "mods/Ixeris-4.7.1+1.20.1-forge.jar",
+   "size": 1597121,
+   "sha1": "d1ff17570c3eb9ac98b26cb975505c7466ba191a"
+  },
+  {
+   "path": "mods/JadeAddons-1.20.1-Forge-5.5.1.jar",
+   "size": 91754,
+   "sha1": "c4339eb3ef0c4728cb511efe60726653a35c7a0d"
+  },
+  {
+   "path": "mods/jei-1.20.1-forge-15.75.0.244.jar",
+   "size": 6629966,
+   "sha1": "b937806f542099faf1b8df9b88ab425158a55183"
+  },
+  {
+   "path": "mods/justenoughbreeding-forge-1.20.1-3.0.1.jar",
+   "size": 597960,
+   "sha1": "9e8eb217468e8970c08d30c84f901e515f55279a"
+  },
+  {
+   "path": "mods/kotlinforforge-4.12.0-all.jar",
+   "size": 7442998,
+   "sha1": "962fdb760409d6d71cbf079235f1ca94e3863a22"
+  },
+  {
+   "path": "mods/Krypton Reno-forge-1.20.1-26.1.1-1.20.1.jar",
+   "size": 1793920,
+   "sha1": "bfa957bfa1f477f2cba4bd7fdf0e803095f80621"
+  },
+  {
+   "path": "mods/LatexsDelight-1.20.1-1.0.2.jar",
+   "size": 346744,
+   "sha1": "21124e1161f60e5794a8d106971499300dd60a4d"
+  },
+  {
+   "path": "mods/letmedespawn-1.20.x-forge-1.5.0.jar",
+   "size": 14789,
+   "sha1": "878dd35df02e1e17b7eb16113147f964eda8847f"
+  },
+  {
+   "path": "mods/libIPN-forge-1.20-4.0.2.jar",
+   "size": 693301,
+   "sha1": "3e7c7fcdc037a6ae3d9146e718d87fc83f88f6d5"
+  },
+  {
+   "path": "mods/libjf-3.12.5.jar",
+   "size": 999935,
+   "sha1": "0271ccc0e9621051cbcfc0ab5043ca7c2261634c"
+  },
+  {
+   "path": "mods/lightload-1.0.1.jar",
+   "size": 558076,
+   "sha1": "945b52694b3e97c75c40ed09a6d02e4bd9fb8e20"
+  },
+  {
+   "path": "mods/lightspeed-1.20.1-1.2.3.jar",
+   "size": 241599,
+   "sha1": "f75389bf8590cff9746d8eefa74fa8bf4211323d"
+  },
+  {
+   "path": "mods/MaFgLib-0.1.14-mc1.20.1.jar",
+   "size": 521709,
+   "sha1": "fd18a3d8a9a72ee27cbb709a88c061b2347d2244"
+  },
+  {
+   "path": "mods/MCAC_Patch_pack.jar",
+   "size": 25796,
+   "sha1": "79cb0091bbc80a8023e0dbd5ca3483cc873d2308"
+  },
+  {
+   "path": "mods/mcw-furniture-3.4.1-mc1.20.1forge.jar",
+   "size": 2174615,
+   "sha1": "c05189646bbde5c0d4486b93de0d707115f8445c"
+  },
+  {
+   "path": "mods/mezz_config-1.20.1-forge-0.7.6.jar",
+   "size": 386918,
+   "sha1": "e41e9c7399c6ea24e3766f7c9f33f6e0711e2783"
+  },
+  {
+   "path": "mods/modefite-forge-1.0.3+1.20.1.jar",
+   "size": 164704,
+   "sha1": "274bb79c55736808bd8a1848bdd370838052705f"
+  },
+  {
+   "path": "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+   "size": 76237,
+   "sha1": "d751153e722a4e014691c83f39f5b07c6ec5333c"
+  },
+  {
+   "path": "mods/MyNethersDelight-1.20.1-1.10.4.jar",
+   "size": 902519,
+   "sha1": "818a9a562ef03d42f15d31f8960d2410bca049e3"
+  },
+  {
+   "path": "mods/MyServerIsCompatible-1.20-1.0.jar",
+   "size": 3482,
+   "sha1": "a53abcabc6c3531667049be249b3fb165aad5468"
+  },
+  {
+   "path": "mods/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+   "size": 188661,
+   "sha1": "79ebc5e66a5ee3ce92afb340e693d506e97361a0"
+  },
+  {
+   "path": "mods/particle_core-0.3.3+1.20.1+forge.jar",
+   "size": 773448,
+   "sha1": "1da5744853d17979033d5ee3cd4251b8340ea7be"
+  },
+  {
+   "path": "mods/Placebo-1.20.1-8.6.3.jar",
+   "size": 282474,
+   "sha1": "e85f53de2e582a79ce25ff1df1e7b5b5fc08440f"
+  },
+  {
+   "path": "mods/polylib-forge-2000.0.3-build.143.jar",
+   "size": 1343694,
+   "sha1": "bf49919adc9e9109196762ff20030f823790e2db"
+  },
+  {
+   "path": "mods/ProjectE-1.20.1-PE1.0.1.jar",
+   "size": 2257347,
+   "sha1": "affd130b8a77e60dd7d7f7f3621d0182d82d13e1"
+  },
+  {
+   "path": "mods/projectexpansion-1.20.1-2.0.3.jar",
+   "size": 1557412,
+   "sha1": "23eac33995811c941093fd016f469b78b8e43549"
+  },
+  {
+   "path": "mods/punchy-3.2c-forge-1.20.1.jar",
+   "size": 4188888,
+   "sha1": "f5c7a8374d3135b3a894969efeb2fb0b4db3d6b4"
+  },
+  {
+   "path": "mods/PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+   "size": 1790007,
+   "sha1": "d2e79bc84f0f2e75e3212ab236af08528117b213"
+  },
+  {
+   "path": "mods/radiantgear-forge-2.2.0+1.20.1.jar",
+   "size": 47170,
+   "sha1": "525b3ebccece23ed6bf4945a1c054c21599fc083"
+  },
+  {
+   "path": "mods/refinedpolymorph-0.1.1-1.20.1.jar",
+   "size": 25272,
+   "sha1": "6268974fcb84a01d52b70a78232c2bd6f2a450f8"
+  },
+  {
+   "path": "mods/respackopts-4.6.2.jar",
+   "size": 350174,
+   "sha1": "549549119817b55a56aa2c58eacc0dd9051b52be"
+  },
+  {
+   "path": "mods/saturn-mc1.20.1-0.1.3.jar",
+   "size": 92319,
+   "sha1": "ad93f99d46714c46aaa6a4409aeca506e9fcac99"
+  },
+  {
+   "path": "mods/statuseffectbars-1.20.1-Forge-1.0.3.jar",
+   "size": 212980,
+   "sha1": "342702843a5e15e05149bc791699464cf57bd893"
+  },
+  {
+   "path": "mods/SwordBlockingMechanics-v8.0.2-1.20.1-Forge.jar",
+   "size": 110938,
+   "sha1": "17aa770e19931ff14bd700788cacccba8061e783"
+  },
+  {
+   "path": "mods/uncrafting_table-1.20.1-forge-1.1.0.jar",
+   "size": 67623,
+   "sha1": "70b5c665d91c6ee6782e197f5de6a962ba557c82"
+  },
+  {
+   "path": "mods/underlay-1.0.5-forge-mc1.20.1.jar",
+   "size": 294358,
+   "sha1": "61451723656cca72c713695061ccac769633b0de"
+  },
+  {
+   "path": "mods/voicechat-forge-1.20.1-2.6.28.jar",
+   "size": 4941883,
+   "sha1": "7b2fedf13d3d6393e8a5320092f15c861a03ce71"
+  },
+  {
+   "path": "mods/watut-forge-1.20.1-1.2.3.jar",
+   "size": 435496,
+   "sha1": "d376debf1f96f37dbedf56919baeb7da2dcef9ab"
+  },
+  {
+   "path": "mods/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+   "size": 1105891,
+   "sha1": "644731e321c53a35a0b3177a3cc6347fe38002f4"
+  },
+  {
+   "path": "mods/zfastnoise-1.0.13+1.20+forge.jar",
+   "size": 666300,
+   "sha1": "94461ab36f5bfec54f10b13f5fde40c7586a2a0e"
+  },
+  {
+   "path": "mods/zzzz-oculus-mc1.20.1-1.8.0.jar",
+   "size": 2851119,
+   "sha1": "984f774e71790deaec674c7587bd24e0711871b2"
+  },
+  {
+   "path": "mods/[3D 皮肤层] skinlayers3d-forge-1.11.2-mc1.20.1.jar",
+   "size": 2168901,
+   "sha1": "473b49e775f4c9dd746929f20c33f8132b86f235"
+  },
+  {
+   "path": "mods/[FTB 区块] ftb-chunks-forge-2001.3.8.jar",
+   "size": 1159043,
+   "sha1": "ee2d0cdac6d2ca31f43da30f76dff8c6bae9d687"
+  },
+  {
+   "path": "mods/[FTB 团队] ftb-teams-forge-2001.3.2.jar",
+   "size": 252579,
+   "sha1": "c49023f5d471aa1ba7fc624d2565fe9e82b7117e"
+  },
+  {
+   "path": "mods/[FTB备份2] ftbbackups2-forge-1.20-1.0.23.jar",
+   "size": 1954591,
+   "sha1": "4b100de40338247a3fbf4d1fd1846257c5338189"
+  },
+  {
+   "path": "mods/[JEI扩展] jeiintegration_1.20.1-10.0.0.jar",
+   "size": 26940,
+   "sha1": "0aa9c598105938ee0be35f1c1b31ab5d936b0ef6"
+  },
+  {
+   "path": "mods/[Minecraft Chromium 嵌入式框架] mcef-forge-2.1.6-1.20.1.jar",
+   "size": 218417,
+   "sha1": "6d9fa1433d509be242d1d74282d02a0fbebde110"
+  },
+  {
+   "path": "mods/[RS 无限范围增幅卡] RSInfinityBooster-1.20.1-1.0+41.jar",
+   "size": 33622,
+   "sha1": "fa5d1ae8a115998067e6805c9748cbce64ab960a"
+  },
+  {
+   "path": "mods/[TaCZ：绿葡萄战术装备] lrtactical-1.20.1-0.4.1.jar",
+   "size": 5439652,
+   "sha1": "f6b3b49aa6624cd6057cd0fbe02de871b8d9316a"
+  },
+  {
+   "path": "mods/[TaC：绿葡萄附属包] lradd-1.20.1-0.3.0.jar",
+   "size": 42492650,
+   "sha1": "3a3bd40a41cbabe8ae2b124ba6d53f54e42e330e"
+  },
+  {
+   "path": "mods/[Xaero的世界地图] xaeroworldmap-forge-1.20.1-1.44.2.jar",
+   "size": 1421224,
+   "sha1": "d7cd24554d9c361b2d8d3efac2cb1408f118917d"
+  },
+  {
+   "path": "mods/[Xaero的地图增强] XaeroPlus-2.35.1+forge-1.20.1-WM1.44.2-MM26.4.2.jar",
+   "size": 8738179,
+   "sha1": "af8870cb419a2150e9226e20de476e86921a4979"
+  },
+  {
+   "path": "mods/[Xaero的小地图] xaerominimap-forge-1.20.1-26.4.2.jar",
+   "size": 2195245,
+   "sha1": "8f5f747a33e787aaa3827b00eb0ad098966499ff"
+  },
+  {
+   "path": "mods/[一键背包整理Next] InventoryProfilesNext-forge-1.20-1.10.20.jar",
+   "size": 1457354,
+   "sha1": "979e74fa10b24a7d7c4d9aeb5824b80f4f9235cf"
+  },
+  {
+   "path": "mods/[万用皮肤补丁] CustomSkinLoader_ForgeV2-14.28.jar",
+   "size": 153877,
+   "sha1": "c7e87169bd8b59a9414620dd0fd63ca5a17c235d"
+  },
+  {
+   "path": "mods/[乡村乐事] rusticdelight-forge-1.20.1-1.7.0.jar",
+   "size": 1069222,
+   "sha1": "bca9adf60b59951ae5049149185da64a6f7b6f8a"
+  },
+  {
+   "path": "mods/[信雅互联] Connector-1.0.0-beta.49+1.20.1.jar",
+   "size": 5046109,
+   "sha1": "2b167110353c0622939a674b80ae35b1ed6b5625"
+  },
+  {
+   "path": "mods/[全息蓝图] Forgematica-0.1.13-mc1.20.1.jar",
+   "size": 997501,
+   "sha1": "d235d2ac0ce0143425d4d1e3d9a32d32fc994a93"
+  },
+  {
+   "path": "mods/[内存泄漏修复] memoryleakfix-forge-1.17+-1.1.5.jar",
+   "size": 227925,
+   "sha1": "9f60142dd94631800386a16a4ad70ad9e84cd78a"
+  },
+  {
+   "path": "mods/[内置网页浏览器] webdisplays-2.0.2-1.20.1.jar",
+   "size": 811968,
+   "sha1": "f05566e3b898de8542fa7fa79aebd2cff69b89e6"
+  },
+  {
+   "path": "mods/[农夫乐事] FarmersDelight-1.20.1-1.3.2.jar",
+   "size": 3313327,
+   "sha1": "397763ae36dc2e0f526e0338c875850437580157"
+  },
+  {
+   "path": "mods/[农夫暇事] farmersrespite-1.20.1-2.1.2.jar",
+   "size": 537307,
+   "sha1": "9ae5bc246cb1a8f3573ab685a4e9ddfaf869e2de"
+  },
+  {
+   "path": "mods/[凤梨乐事] PineappleDelight-1.1.4-1.20.1-forge.jar",
+   "size": 672017,
+   "sha1": "617e2837dea3ae55951d3781211cb3b18cc58817"
+  },
+  {
+   "path": "mods/[加速渲染] acceleratedrendering-1.0.14-1.20.1-alpha.jar",
+   "size": 907019,
+   "sha1": "4c38a700ea356ec1bb1f9eedab83d27342ac65d6"
+  },
+  {
+   "path": "mods/[动力乐事] delightfulcreators-1.1.9.jar",
+   "size": 414596,
+   "sha1": "1165d2948968f017fc7ae0a1664638d15afeb2dd"
+  },
+  {
+   "path": "mods/[动态准星] dynamiccrosshair-9.10+1.20.1-forge.jar",
+   "size": 879924,
+   "sha1": "9ec4f7fefa33d1be77883a080f69b2bc9c521ea4"
+  },
+  {
+   "path": "mods/[多态合成] polymorph-forge-0.49.10+1.20.1.jar",
+   "size": 299601,
+   "sha1": "e4afd6f512cc06311320357ed974cee586e031c3"
+  },
+  {
+   "path": "mods/[多趣乐事] moredelight-26.05.20-1.20-forge.jar",
+   "size": 144021,
+   "sha1": "42a481b7273aa19d57ea63a89fc100558d1844e4"
+  },
+  {
+   "path": "mods/[实体渲染机制优化] entityculling-forge-1.10.5-mc1.20.1.jar",
+   "size": 1590221,
+   "sha1": "b818f6d792b79f4ec116c89704e70292bd6f72b5"
+  },
+  {
+   "path": "mods/[崩溃优化] notenoughcrashes-4.4.9+1.20.1-forge.jar",
+   "size": 134885,
+   "sha1": "5d786730c1aee28751d480d497ce893cdff0bb87"
+  },
+  {
+   "path": "mods/[工作台性能优化] FastWorkbench-1.20.1-8.0.4.jar",
+   "size": 28188,
+   "sha1": "1a322a85e7c7024b8a0715c12d27b5ed0930d729"
+  },
+  {
+   "path": "mods/[异步粒子] AsyncParticles-20.1.4.0-beta.1+1.20.1.jar",
+   "size": 1979762,
+   "sha1": "cb749d2aa197e19df4ccf79f643385102efa66f6"
+  },
+  {
+   "path": "mods/[搬运] carryon-forge-1.20.1-2.1.2.7.jar",
+   "size": 439457,
+   "sha1": "9999714ca3dd2f2401f0396ca44f3b27c3784c4f"
+  },
+  {
+   "path": "mods/[救救我的答辩网络] smsn-forge-1.4.3-1.20.1.jar",
+   "size": 134583,
+   "sha1": "9ef4805973cf4371691a50e1270905f658c3507d"
+  },
+  {
+   "path": "mods/[时装盔甲重置版] cosmeticarmorreworked-1.20.1-v1a.jar",
+   "size": 88752,
+   "sha1": "afd9fa3fe95e8c086e8d439df403ed1e5ea5cbea"
+  },
+  {
+   "path": "mods/[更多动画] notenoughanimations-forge-1.12.8-mc1.20.1.jar",
+   "size": 1877968,
+   "sha1": "2fbb5816449fa3762d9e0f47801f6e147201d257"
+  },
+  {
+   "path": "mods/[更好的F3] BetterF3-7.0.2-Forge-1.20.1.jar",
+   "size": 468517,
+   "sha1": "b65cba59e87dc6c6d1aa9c47f09b9996b4e5075d"
+  },
+  {
+   "path": "mods/[更好的树叶渲染优化重铸版] CullLessLeaves-Reforged-1.20.1-1.0.5.jar",
+   "size": 22474,
+   "sha1": "71b1603071461e036a3ba2aaeeb52cc10fa3d348"
+  },
+  {
+   "path": "mods/[更好的生物群系过渡] betterbiomeblend-forge-1.20.1-1.4.0.jar",
+   "size": 69974,
+   "sha1": "dddd13b1f45cd89bd17c4ad5519eb09bbe925079"
+  },
+  {
+   "path": "mods/[末地乐事] ends_delight-2.6+forge.1.20.1.jar",
+   "size": 273137,
+   "sha1": "8ed36246049dfca6a1c09bbc45db9a14f26fc531"
+  },
+  {
+   "path": "mods/[末影接口] EnderIO-1.20.1-6.2.18-beta-all.jar",
+   "size": 8086393,
+   "sha1": "33587f98f2d96507de0e9d2f57f5ab35328ace7d"
+  },
+  {
+   "path": "mods/[机械动力] create-1.20.1-6.0.8.jar",
+   "size": 19170905,
+   "sha1": "b13d912b9247a38d66d11598c121442585a1c1e9"
+  },
+  {
+   "path": "mods/[机械动力：中央厨房] create_central_kitchen-1.20.1-for-create-6.0.8-1.5.0.jar",
+   "size": 835363,
+   "sha1": "bb724b37b191f6bcbe1e6bc395742e50352e8dbc"
+  },
+  {
+   "path": "mods/[机械动力：伪装方块+] copycats-3.0.7+mc.1.20.1-forge.jar",
+   "size": 1996097,
+   "sha1": "5d0f497695fc2ee4ef89f1898458882b9d2d3aad"
+  },
+  {
+   "path": "mods/[机械动力：内饰] interiors-1.20.1-forge-0.6.0.jar",
+   "size": 489265,
+   "sha1": "3371c5ab69a1169f74bee7ab6349bc0f5d6e69bb"
+  },
+  {
+   "path": "mods/[机械动力：创想附加] createaddition-1.20.1-1.3.3.jar",
+   "size": 1577313,
+   "sha1": "c7d464c451fdc2979bc29a67d7eec2a30858af12"
+  },
+  {
+   "path": "mods/[机械动力：创意传动] create_connected-1.2.3-mc1.20.1-all.jar",
+   "size": 6791072,
+   "sha1": "98b4a41c452476496713df16ce4d52fc9f476508"
+  },
+  {
+   "path": "mods/[机械动力：动态终端] createcontraptionterminals-1.20-1.2.0.jar",
+   "size": 88862,
+   "sha1": "10bedd1b9b03eb950936e29e339bf840ee739b65"
+  },
+  {
+   "path": "mods/[机械动力：原子核动] createnuclear-1.3.1-forge.jar",
+   "size": 1825902,
+   "sha1": "22913a9132538fe8c86a27b8de5f7b7b8842e30d"
+  },
+  {
+   "path": "mods/[机械动力：咖啡馆] createcafe-1.3-1.20.1.jar",
+   "size": 385400,
+   "sha1": "7e3070e7793143e36144792d46a9475dc1ede8ce"
+  },
+  {
+   "path": "mods/[机械动力：多彩边框] createframed-1.7.1.jar",
+   "size": 1240635,
+   "sha1": "2751ff7b421f12ea8da28e0169bb1db2f08f8b40"
+  },
+  {
+   "path": "mods/[机械动力：汽鸣铁道] Steam_Rails-1.7.2+forge-mc1.20.1.jar",
+   "size": 16819720,
+   "sha1": "15d317afd2459368b19c23f2bdfefdeb87708bdd"
+  },
+  {
+   "path": "mods/[机械动力：液体燃料] createliquidfuel-2.1.1-1.20.1.jar",
+   "size": 20245,
+   "sha1": "d216cf52735f8e4d3594943139599f6b0b20b8cf"
+  },
+  {
+   "path": "mods/[机械动力：电气时代] create-new-age-1.2.0+forge-mc1.20.1.jar",
+   "size": 1206077,
+   "sha1": "d84322b22219888a55ad0520150ad3ef784d208a"
+  },
+  {
+   "path": "mods/[机械动力：筛子] createsifter-1.20.1-1.8.6-6.0.6.jar",
+   "size": 620951,
+   "sha1": "392d21477c1bba6c47f2a5fced662875b016a09e"
+  },
+  {
+   "path": "mods/[机械动力：自动扶梯] escalated-1.2.1-create.6.0.8-mc.1.20.1-forge.jar",
+   "size": 701829,
+   "sha1": "0e371200b2c77d21aec10f646ce6533a7d94c221"
+  },
+  {
+   "path": "mods/[机械动力：铁路导航] createrailwaysnavigator-forge-1.20.1-beta-0.9.1-C6.jar",
+   "size": 2062425,
+   "sha1": "8293dea7770d1513783fb76ee5c03413b65d9237"
+  },
+  {
+   "path": "mods/[机械动力：附魔工业] create_enchantment_industry-1.4.1-for-create-6.0.8.jar",
+   "size": 503399,
+   "sha1": "253b76be7c97bd658d709c0a7418b8bca43c1221"
+  },
+  {
+   "path": "mods/[果园乐事] fruitsdelight-1.1.3.jar",
+   "size": 1895935,
+   "sha1": "885455bfa14fa98670f57e4fbf1b0123fa684015"
+  },
+  {
+   "path": "mods/[森罗物语：下界] kaleidoscope_nether-1.1.8-forge+mc1.20.1.jar",
+   "size": 1022391,
+   "sha1": "ad07ae00e6a1d9270fda145fb72c3fb87fc80473"
+  },
+  {
+   "path": "mods/[森罗物语：兼容] kaleidoscope_compat-2.6.5-forge+mc1.20.1.jar",
+   "size": 860396,
+   "sha1": "b059217831d8c8f16ccda3df97c5eca676e9418a"
+  },
+  {
+   "path": "mods/[森罗物语：动态结构] kaleidoscope_contraption-1.0.1.jar",
+   "size": 245961,
+   "sha1": "9477c215aa40996582aa3d32ae9ac399a4c7d673"
+  },
+  {
+   "path": "mods/[森罗物语：厨房] kaleidoscopecookery-1.4.1-forge+mc1.20.1.jar",
+   "size": 5184400,
+   "sha1": "21dbbe0e97966b38bbfd5a45287d7f463dfe0436"
+  },
+  {
+   "path": "mods/[森罗物语：国味] kaleidoscope_chinesefood-1.1.9-1.20.1-fix-all.jar",
+   "size": 9300096,
+   "sha1": "5baf7a53a57110b7a20e1f412078a84a2792c69f"
+  },
+  {
+   "path": "mods/[森罗物语：末地] kaleidoscope_end-1.0.14-forge+mc1.20.1.jar",
+   "size": 1106181,
+   "sha1": "4998ecd33f97f11dbec4d256fa424502de553aa8"
+  },
+  {
+   "path": "mods/[森罗物语：果酒] kaleidoscope_fruit_brew_forge_1.20.1-1.0.2.jar",
+   "size": 259763,
+   "sha1": "faae8ba49d188237ac02858aa237d8e7f3efd7a6"
+  },
+  {
+   "path": "mods/[森罗物语：次元酒窖] kaleidoscope_dim_wine-1.1.4-mc1.20.1-forge.jar",
+   "size": 956625,
+   "sha1": "ffbea06fcea70eaa0014f9b3e93d39a5d4b2cec3"
+  },
+  {
+   "path": "mods/[森罗物语：玩偶] kaleidoscopedoll-1.4.1-forge+mc1.20.1.jar",
+   "size": 3608221,
+   "sha1": "9c1e4a34197e9e69ca5a71dea623993a0784760c"
+  },
+  {
+   "path": "mods/[森罗物语：玩偶工坊] kaleidoscope_doll_workshop-1.0.4-forge+mc1.20.1.jar",
+   "size": 76776,
+   "sha1": "49f868321de291f32fbb2093ba7c0c1fc8702aa9"
+  },
+  {
+   "path": "mods/[森罗物语：酒馆] kaleidoscopetavern-1.2.0-forge+mc1.20.1.jar",
+   "size": 1749797,
+   "sha1": "2e8f6370fb4acae9796705b6e84716c4a398b9c5"
+  },
+  {
+   "path": "mods/[森罗酒馆：世界名酒] kaleidoscope_world_liquor-1.1.9-forge+mc1.20.1-all.jar",
+   "size": 7424749,
+   "sha1": "a7e331a7c7ff7b881b3658121d4b52f7c217665c"
+  },
+  {
+   "path": "mods/[森罗酒馆：老牌酒馆] kaletaold-1.0.0.jar",
+   "size": 31414,
+   "sha1": "4472a416d3730f2c8b01eb8e8d181664cf61fc8f"
+  },
+  {
+   "path": "mods/[森罗酒馆：血酒] kaleidoscope_bloodwine-1.1.0.jar",
+   "size": 154307,
+   "sha1": "61a1acd6c28586371662a3d70e8752d0d636327c"
+  },
+  {
+   "path": "mods/[永恒枪械工坊：零] tacz-1.20.1-1.1.8-hotfix.jar",
+   "size": 57465167,
+   "sha1": "bddafeea4c9c1132ed720c30fbaedfe5ab25e846"
+  },
+  {
+   "path": "mods/[汤姆的简易存储] toms_storage-1.20-1.7.1.jar",
+   "size": 520148,
+   "sha1": "8b70aed9e35ad78fdc2f9fcb94a29dc64ba8d757"
+  },
+  {
+   "path": "mods/[沉浸画框] immersive_paintings-0.6.13+1.20.1-forge.jar",
+   "size": 4856103,
+   "sha1": "3f2a668f2235a6a908fde545d140013456b5412f"
+  },
+  {
+   "path": "mods/[流畅加载重置版] smoothboot(reloaded)-mc1.20.1-0.0.4.jar",
+   "size": 41044,
+   "sha1": "3fd79132dba444bd109b5de4ad75dee06a48e130"
+  },
+  {
+   "path": "mods/[海洋乐事] oceansdelight-1.0.2-1.20.jar",
+   "size": 90353,
+   "sha1": "32af985453bde77bfa56d59cdfb11cab5662c8e1"
+  },
+  {
+   "path": "mods/[火花] spark-1.10.53-forge.jar",
+   "size": 3114590,
+   "sha1": "231fb325368c0660954f47bfb03493f5246fa4d1"
+  },
+  {
+   "path": "mods/[熔炉性能优化] FastFurnace-1.20.1-8.0.2.jar",
+   "size": 6170,
+   "sha1": "b144b8599acd3fac3f8f9d31fa217a4a5b942f61"
+  },
+  {
+   "path": "mods/[物品栏HUD+] inventoryhud.forge.1.20.1-3.4.26.jar",
+   "size": 238088,
+   "sha1": "f0adda10a3d6549e6dfdffd41e72270c61c8a302"
+  },
+  {
+   "path": "mods/[玉 ] Jade-1.20.1-Forge-11.13.3.jar",
+   "size": 553487,
+   "sha1": "d08e64e66521d69e083c8525f1fc507f1c202384"
+  },
+  {
+   "path": "mods/[现代化 UI] ModernUI-Forge-1.20.1-3.12.0.1-universal.jar",
+   "size": 25104473,
+   "sha1": "fcebe51e3c2ca34793f9b132fa05b5494ffc76a4"
+  },
+  {
+   "path": "mods/[现代化修复] modernfix-forge-5.27.83+mc1.20.1.jar",
+   "size": 1003230,
+   "sha1": "24109106b51846d387aa00c06d1445c35410c31c"
+  },
+  {
+   "path": "mods/[矿工乐事] miners_delight-1.20.1-1.4.5-backport.jar",
+   "size": 548776,
+   "sha1": "638438679800711939e7a8029ae3d5340f8c17bd"
+  },
+  {
+   "path": "mods/[禁用聊天举报] NoChatReports-FORGE-1.20.1-v2.2.2.jar",
+   "size": 272740,
+   "sha1": "069396e689ae887d065c8d61b7945e685fbcc65b"
+  },
+  {
+   "path": "mods/[简易生物生成控制] easy_mob_spawn_control-1.5.3.jar",
+   "size": 426234,
+   "sha1": "7fff2108051e5b1fcce9cc9941d38d51ba4b0cb3"
+  },
+  {
+   "path": "mods/[精妙存储] sophisticatedstorage-1.20.1-1.4.79.2056.jar",
+   "size": 1857705,
+   "sha1": "130e9a62afb9b22e54dafbb3e079eb5d3c80e148"
+  },
+  {
+   "path": "mods/[精妙核心] sophisticatedcore-1.20.1-1.3.74.2217.jar",
+   "size": 1624600,
+   "sha1": "deb18e140051a2f21d0eca17f0824f96b6802586"
+  },
+  {
+   "path": "mods/[精妙背包] sophisticatedbackpacks-1.20.1-3.24.63.2044.jar",
+   "size": 1153213,
+   "sha1": "1e440b53378a30e88c4c793f6059bb141ca5fd62"
+  },
+  {
+   "path": "mods/[精致存储] refinedstorage-1.12.4.jar",
+   "size": 3300191,
+   "sha1": "ff9e83c81344d0bfe9e0bb53c6df00c7e0a39cf5"
+  },
+  {
+   "path": "mods/[聊天头像] chat_heads-0.15.7-forge-1.20.jar",
+   "size": 724902,
+   "sha1": "80582e413216eb014d83252b05c731a4a151fe9b"
+  },
+  {
+   "path": "mods/[腌渍乐事] vintagedelight-0.1.6.jar",
+   "size": 1120218,
+   "sha1": "279a68afc8d815e957cabc689e925cdaf7578109"
+  },
+  {
+   "path": "mods/[苹果皮] appleskin-forge-mc1.20.1-2.5.1.jar",
+   "size": 47428,
+   "sha1": "81919356f84eab14258db98924b66c3c38e372b1"
+  },
+  {
+   "path": "mods/[蟹农乐事] crabbersdelight-1.20.1-1.2.3.jar",
+   "size": 619166,
+   "sha1": "30c4aeed44a5302ebea5c3ce98fdd73dfbded868"
+  },
+  {
+   "path": "mods/[装箱乐事] cratedelight-26.07.01-1.20-forge.jar",
+   "size": 197124,
+   "sha1": "50d653951c28d99cc3176be045476637825871f1"
+  },
+  {
+   "path": "mods/[输入法冲突修复] IMBlocker-5.6.3-forge+1.17-1.20.4.jar",
+   "size": 236911,
+   "sha1": "4f5d282915537b4b178d59754d3fbae815c312f1"
+  },
+  {
+   "path": "mods/[连锁破坏] ftb-ultimine-forge-2001.1.8.jar",
+   "size": 129653,
+   "sha1": "c2a1eb72c36ad067faafbff4e1618c4db906de74"
+  },
+  {
+   "path": "mods/[通用机械] Mekanism-1.20.1-10.4.16.80.jar",
+   "size": 12558456,
+   "sha1": "b7f12ae710888b01746507a0aa8cb375f5897158"
+  },
+  {
+   "path": "mods/[通用机械发电机] MekanismGenerators-1.20.1-10.4.16.80.jar",
+   "size": 1054586,
+   "sha1": "53fa707fd204ca1dd099a08995c2197145ff9a36"
+  },
+  {
+   "path": "mods/[配置界面] configured-forge-1.20.1-2.2.3.jar",
+   "size": 418929,
+   "sha1": "065c2d287a52f52fc8d33d780192325ee6f4b6ae"
+  },
+  {
+   "path": "mods/[钠／Embeddium：动态光源] sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+   "size": 511601,
+   "sha1": "d27524e85bed0f0af83c03be46f9ca3eb02a1be9"
+  },
+  {
+   "path": "mods/[铁氧体磁芯] ferritecore-6.0.1-forge.jar",
+   "size": 123034,
+   "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba"
+  },
+  {
+   "path": "mods/[铷 · 扩展] rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar",
+   "size": 568608,
+   "sha1": "bb422d5626bf69841e444a3e545c8e71b6928cf8"
+  },
+  {
+   "path": "mods/[鞘翅插槽 ／ 鞘翅槽位] elytraslot-forge-6.4.4+1.20.1.jar",
+   "size": 100660,
+   "sha1": "f11443ef3371fa790eb33cba1a517638a3afcb07"
+  },
+  {
+   "path": "mods/[飘扬披风] waveycapes-forge-1.11.3-mc1.20.1.jar",
+   "size": 1778521,
+   "sha1": "04028c18a6b4d6c190ed4dd95350521932b43d13"
+  },
+  {
+   "path": "mods/[齿轮与酒馆] creategearsandtavern-1.1.7.jar",
+   "size": 906455,
+   "sha1": "273de0787499dc8ec5419423fbefe2b8dd27cc7d"
+  },
+  {
+   "path": "defaultconfigs/ftbessentials-server.snbt",
+   "size": 237,
+   "sha1": "c34391925077ffa06f8351d074281ba9661bc640"
+  },
+  {
+   "path": "defaultconfigs/createultimine/createultimine-server.snbt",
+   "size": 187,
+   "sha1": "4cffd2a021c22f25e64dba7388364210c1cf913a"
+  },
+  {
+   "path": "defaultconfigs/ftbchunks/client-config.snbt",
+   "size": 163,
+   "sha1": "3fd4a46d41732edd1bae7192b8265a52c1be85ef"
+  },
+  {
+   "path": "defaultconfigs/ftbchunks/ftbchunks-world.snbt",
+   "size": 181,
+   "sha1": "9eacdd0ab992381e8942d0d27b0c54b3abbeb131"
+  },
+  {
+   "path": "defaultconfigs/ftblibrary/ftblibrary-client.snbt",
+   "size": 157,
+   "sha1": "991fe2ed7f037250d4de9696cbccb4e6facb4753"
+  },
+  {
+   "path": "defaultconfigs/ftbultimine/ftbultimine-client.snbt",
+   "size": 158,
+   "sha1": "a941713d1967797f43a95bc314d39fd2c7eabc86"
+  },
+  {
+   "path": "defaultconfigs/ftbultimine/ftbultimine-server.snbt",
+   "size": 184,
+   "sha1": "e2e3b660cc3d64a78049ddbc62e0ea6d0dcda4c6"
+  },
+  {
+   "path": "config/acceleratedrendering-client.toml",
+   "size": 29543,
+   "sha1": "d16a0931f028d2bac34e3ced894481106bd0165b"
+  },
+  {
+   "path": "config/alltheleaks.json",
+   "size": 278,
+   "sha1": "7642ca2c4f446adea6059cf9baa61ac056f6ca70"
+  },
+  {
+   "path": "config/appleskin-client.toml",
+   "size": 1361,
+   "sha1": "01ddb88e420140c33e4cfc0c105edd6e40a5f2c7"
+  },
+  {
+   "path": "config/ardas_uncrafting_table-common.toml",
+   "size": 374,
+   "sha1": "687d7edd3cab5bc7af40d0e759d665fa8b5f25fd"
+  },
+  {
+   "path": "config/badoptimizations.txt",
+   "size": 3458,
+   "sha1": "aff5e1434dd35e1349ef9ebb6a40148c71e7bab2"
+  },
+  {
+   "path": "config/bandwidthoptimizer-client.toml",
+   "size": 1206,
+   "sha1": "6677e15336eb8b93e780ebdcfbce96eaeea977b6"
+  },
+  {
+   "path": "config/bandwidthoptimizer-common.toml",
+   "size": 5212,
+   "sha1": "e08d6d8f84f6ce206f6f0b9e7cca05e5beff978e"
+  },
+  {
+   "path": "config/betteradvancements-client.toml",
+   "size": 999,
+   "sha1": "3d761be6a0eacedf76c0f715674ef7614e0ec2ac"
+  },
+  {
+   "path": "config/betterf3.toml",
+   "size": 3040,
+   "sha1": "b217abd396e121985e24e940efb5b6eb896e8eb5"
+  },
+  {
+   "path": "config/betterpingdisplay-client.toml",
+   "size": 664,
+   "sha1": "3c389c6e4f50199bec067b8b83c3ed59321cb675"
+  },
+  {
+   "path": "config/carbon-client.toml",
+   "size": 558,
+   "sha1": "dd86c452ad941abc74d1db6d872f4a09242a26c0"
+  },
+  {
+   "path": "config/carryon-client.toml",
+   "size": 590,
+   "sha1": "9fb9fbd6e6ec34a8f19e6a1e3adc113119448bec"
+  },
+  {
+   "path": "config/carryon-common.toml",
+   "size": 7153,
+   "sha1": "d091d3a1dd77efc1dfe683b5142fba2ed2bf1c7e"
+  },
+  {
+   "path": "config/changed-client.toml",
+   "size": 1467,
+   "sha1": "7caa35fa66cab7a8790365f0c5ca1e65718967cd"
+  },
+  {
+   "path": "config/changed-client.toml.bak",
+   "size": 1465,
+   "sha1": "fed466ea1f3923fc7c8d2af6465e4d1492f5171d"
+  },
+  {
+   "path": "config/changed-common.toml",
+   "size": 439,
+   "sha1": "c701a6e4eb6a61776202324a5a61c415e42dfa1c"
+  },
+  {
+   "path": "config/changedextras-client.toml",
+   "size": 104,
+   "sha1": "1145838f19c0b17c2ac0ea74c859990679db076e"
+  },
+  {
+   "path": "config/changed_additions-client.toml",
+   "size": 1014,
+   "sha1": "e9d8897818d904676e89b71f48d2895d51de9273"
+  },
+  {
+   "path": "config/changed_addon-client.toml",
+   "size": 2946,
+   "sha1": "d1935d49318d640a18a1667f06d80da0b90a9fb1"
+  },
+  {
+   "path": "config/chat_heads.json5",
+   "size": 229,
+   "sha1": "1fbe7a72d52b51ca9a8a598cf67ed28caa3ed87f"
+  },
+  {
+   "path": "config/configured-client.toml",
+   "size": 93,
+   "sha1": "c4b064426a9c637df9d373cd60839250caf1b2a2"
+  },
+  {
+   "path": "config/connector.json",
+   "size": 144,
+   "sha1": "23753ccb810b4975165448040217d5c5d55a8322"
+  },
+  {
+   "path": "config/continuity.json",
+   "size": 122,
+   "sha1": "dcd61957c3ede67c890235ee6615d0f0945118cd"
+  },
+  {
+   "path": "config/copycats-client.toml",
+   "size": 342,
+   "sha1": "e113d0d36c8005058d3458f3127172958922f26c"
+  },
+  {
+   "path": "config/copycats-common.toml",
+   "size": 2167,
+   "sha1": "ae937ec10a37aa60cd5e5013ee23fd7957ea0548"
+  },
+  {
+   "path": "config/cosmeticarmorreworked-client.toml",
+   "size": 1230,
+   "sha1": "ae16b9d64e0ce6a136e8feb2533859729fb4daf9"
+  },
+  {
+   "path": "config/cosmeticarmorreworked-common.toml",
+   "size": 379,
+   "sha1": "1c8e89f7f3f6a305ca79dd5b32511aea9c6a6f36"
+  },
+  {
+   "path": "config/crabbersdelight-common.toml",
+   "size": 833,
+   "sha1": "c2ed0b545827c21918f2be8c7d3dc4ecc012a587"
+  },
+  {
+   "path": "config/create-client.toml",
+   "size": 4397,
+   "sha1": "f0e3b28d365068349fb5c06215da6f76dfd4497c"
+  },
+  {
+   "path": "config/create-common.toml",
+   "size": 157,
+   "sha1": "41cda6916fe6ee82d14411d094f884862ef2b3de"
+  },
+  {
+   "path": "config/createaddition-common.toml",
+   "size": 4446,
+   "sha1": "0d56e3d118eef998d420e0ee11d784442f3595a9"
+  },
+  {
+   "path": "config/createbigcannons-client.toml",
+   "size": 3449,
+   "sha1": "e07c8b80bb8e61859a921306f9379bdb14c2b726"
+  },
+  {
+   "path": "config/createcafe-common.toml",
+   "size": 106,
+   "sha1": "2c2256f8fc9c1483591363a295b7817ee628ce09"
+  },
+  {
+   "path": "config/createjeicompat-client.toml",
+   "size": 264,
+   "sha1": "37afe97425fda16d7f5ca73dfc2a8148b268be7d"
+  },
+  {
+   "path": "config/createnuclear-common.toml",
+   "size": 967,
+   "sha1": "121d4d19194f89e22b33346025930229a6e42ede"
+  },
+  {
+   "path": "config/createrailwaysnavigator-client.toml",
+   "size": 1563,
+   "sha1": "967531fb4803b9e1107ef6c18a82a185a17aa1db"
+  },
+  {
+   "path": "config/createrailwaysnavigator-common.toml",
+   "size": 4361,
+   "sha1": "5b8cc99f42d0aa1288a5dc160864778ae63f7d22"
+  },
+  {
+   "path": "config/createsifter-client.toml",
+   "size": 149,
+   "sha1": "7ac6bb605e10eee9a309d16d17ac148fee47bcab"
+  },
+  {
+   "path": "config/createsifter-common.toml",
+   "size": 496,
+   "sha1": "851fe9adf641be197163273c314d59f0b1558d33"
+  },
+  {
+   "path": "config/createtreadmill-common.toml",
+   "size": 442,
+   "sha1": "35b4bc0721d527e4abe1e3b306c9ceceeffafad0"
+  },
+  {
+   "path": "config/create_central_kitchen-common.toml",
+   "size": 1343,
+   "sha1": "237aa60267e9c752cd4e39a20af3d66a9b2d83b5"
+  },
+  {
+   "path": "config/create_connected-common.toml",
+   "size": 1755,
+   "sha1": "2af0a69c2a9be0e7fc3b54563b40e3830780beb1"
+  },
+  {
+   "path": "config/create_new_age-client.toml",
+   "size": 254,
+   "sha1": "496d11b4d81138333a0dc9bc8cf12689e5626eea"
+  },
+  {
+   "path": "config/create_new_age-common.toml",
+   "size": 4261,
+   "sha1": "8621eb83a33db6f1d412317c04ff6535129fa2f6"
+  },
+  {
+   "path": "config/cull-less-leaves.json",
+   "size": 35,
+   "sha1": "62ff3023e189145815899d2d0b35b362fe5a9f5d"
+  },
+  {
+   "path": "config/curios-client.toml",
+   "size": 706,
+   "sha1": "3034250c05362494c9f366e5cca449dcea88885d"
+  },
+  {
+   "path": "config/curios-common.toml",
+   "size": 161,
+   "sha1": "71b3af0db517d1651174a40732633899cbabc927"
+  },
+  {
+   "path": "config/curios_for_ammo_box-common.toml",
+   "size": 337,
+   "sha1": "aa9b6e8c70e46c9270d7a43c1a232a530f789626"
+  },
+  {
+   "path": "config/do_a_barrel_roll-client.json",
+   "size": 1694,
+   "sha1": "1945ab9b5449b752c74388b4a25e38495a6a125c"
+  },
+  {
+   "path": "config/do_a_barrel_roll-server.json",
+   "size": 2,
+   "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f"
+  },
+  {
+   "path": "config/draggable_lists.json5",
+   "size": 68,
+   "sha1": "b67607d13e477db8e4650e77d75796e82f815e87"
+  },
+  {
+   "path": "config/dragonlib-common.toml",
+   "size": 2984,
+   "sha1": "c1e56965819b763b9331d6a7321ee17324b225b9"
+  },
+  {
+   "path": "config/dynamiccrosshair.json5",
+   "size": 3694,
+   "sha1": "cd7bec13f3e5a2975c25bba4cd73765458097578"
+  },
+  {
+   "path": "config/easy_mob_spawn_control-client.toml",
+   "size": 141,
+   "sha1": "c494eee0dcbb54cdd7648f87467bfead3f652e3c"
+  },
+  {
+   "path": "config/easy_mob_spawn_control-common.toml",
+   "size": 782,
+   "sha1": "5aa7043ef8f955c448cbd4c36a5b098003849208"
+  },
+  {
+   "path": "config/embeddium-fingerprint.json",
+   "size": 427,
+   "sha1": "a9974dcac34d6509f9d56e7ad0bd8a6ca4e411c1"
+  },
+  {
+   "path": "config/embeddium-mixins.properties",
+   "size": 269,
+   "sha1": "a729ee50d18cf2204ff9fc33bc21641d55185c88"
+  },
+  {
+   "path": "config/embeddium-options.json",
+   "size": 845,
+   "sha1": "019e14e1a81b2cccc3b528e2cc3f2b777d932124"
+  },
+  {
+   "path": "config/emi.css",
+   "size": 10189,
+   "sha1": "ce0fedbfa2556c8c1f1e320eb82af032ba81e8c3"
+  },
+  {
+   "path": "config/emitrades.json5",
+   "size": 115,
+   "sha1": "4c7df3b8eab2e322d71f167f4129cde54f322f0b"
+  },
+  {
+   "path": "config/emi_ores-client.json",
+   "size": 97,
+   "sha1": "47f12bc9d15cdca075a06c5ba8c680a331283099"
+  },
+  {
+   "path": "config/enchdesc.json",
+   "size": 189,
+   "sha1": "171e9e9bf1c0eb070d19730bf2eb2a2e049bfbbb"
+  },
+  {
+   "path": "config/ends_delight-common.toml",
+   "size": 675,
+   "sha1": "bc66c282aa6d3bf378186b296d048662e07b48bc"
+  },
+  {
+   "path": "config/entityculling.json",
+   "size": 2248,
+   "sha1": "71d872172923ba0b593d8654bfd596f9520ddc8b"
+  },
+  {
+   "path": "config/entity_model_features.json",
+   "size": 1242,
+   "sha1": "7fefe690037952896b8f0d2cdf1f27f6ac53a58d"
+  },
+  {
+   "path": "config/entity_texture_features.json",
+   "size": 1421,
+   "sha1": "0c6f24de039524572d381135891103ff4f3c4930"
+  },
+  {
+   "path": "config/etf_warnings.json",
+   "size": 28,
+   "sha1": "1573fc320a363b30a1a5e4cae1d4596ec177085d"
+  },
+  {
+   "path": "config/fabricskyboxes-config.json",
+   "size": 170,
+   "sha1": "eab9a142474680627e71929228abccc2c8d50cc7"
+  },
+  {
+   "path": "config/fabulous-furnished-client.json",
+   "size": 119,
+   "sha1": "89fa56ae75222c8de89f54bf621feedd557df8be"
+  },
+  {
+   "path": "config/farmersdelight-client.toml",
+   "size": 478,
+   "sha1": "0837b7da65d2d2b5fe8430ecddae8a97379d8c55"
+  },
+  {
+   "path": "config/farmersdelight-common.toml",
+   "size": 3930,
+   "sha1": "5f3a0af48b61c6b2935284df7282d6a32fad7414"
+  },
+  {
+   "path": "config/farmersrespite-common.toml",
+   "size": 166,
+   "sha1": "ca4ed7818f8eaa815fa8afcf56a862a35940acdd"
+  },
+  {
+   "path": "config/fastbench.cfg",
+   "size": 541,
+   "sha1": "b3f5e39b2531a4c40082b5f6bde35955d2d76f4d"
+  },
+  {
+   "path": "config/ferritecore-mixin.toml",
+   "size": 1516,
+   "sha1": "bada32b53873ce4121ffefb82ca804c94aef2e0b"
+  },
+  {
+   "path": "config/firstperson.json",
+   "size": 593,
+   "sha1": "55267bb6ab68f555c50522997ff88d3dae99df15"
+  },
+  {
+   "path": "config/flywheel-client.toml",
+   "size": 627,
+   "sha1": "442c4331edc30b496fc5176ea841ee206bda527d"
+  },
+  {
+   "path": "config/fml.toml",
+   "size": 1147,
+   "sha1": "1913d980cd715718ae98f861b19f560a11db345f"
+  },
+  {
+   "path": "config/forge-client.toml",
+   "size": 1628,
+   "sha1": "55e80f51f0c9cf66de1f95c4d775b24dc59627a1"
+  },
+  {
+   "path": "config/forgematica.json",
+   "size": 9152,
+   "sha1": "6efc6f63d46bf9c4b7d8a82934d26f76ab51a61e"
+  },
+  {
+   "path": "config/fruitsdelight-common.toml",
+   "size": 933,
+   "sha1": "bafd5dd9db9919d2ae5989df4c7a4f133cfa45fe"
+  },
+  {
+   "path": "config/ftbbackups2.json",
+   "size": 3428,
+   "sha1": "7627eca1106d93c40770e166ad92acb21117ffb7"
+  },
+  {
+   "path": "config/imblocker.json",
+   "size": 482,
+   "sha1": "5f81abbe15ea2c1483e58cadf7dc6907f1a5d698"
+  },
+  {
+   "path": "config/immediatelyfast.json",
+   "size": 1060,
+   "sha1": "adcb21b0ad5f7f1c124517ff64fc701a737e4ea1"
+  },
+  {
+   "path": "config/immersive_paintings.json",
+   "size": 584,
+   "sha1": "3fda63d6a6fe8e4eafe9872c58fa8695283e3986"
+  },
+  {
+   "path": "config/inventoryhud-client.toml",
+   "size": 5505,
+   "sha1": "c942277942d1b1fd671fd7450807e6943f047c50"
+  },
+  {
+   "path": "config/ixeris.toml",
+   "size": 2349,
+   "sha1": "096a4fecfd01b4a0988ff1412510ad6d7799e366"
+  },
+  {
+   "path": "config/ixeris.toml.bak-20261221-152723",
+   "size": 2145,
+   "sha1": "8bd0da7a1f550e921f21816503227451df7dcc56"
+  },
+  {
+   "path": "config/jecharacters.toml",
+   "size": 917,
+   "sha1": "48f70c578daef7312d44f75372decfd4738945b2"
+  },
+  {
+   "path": "config/jeiintegration-client.toml",
+   "size": 938,
+   "sha1": "e72c9d1f9e21bf8aa3f43c69358d8e57121da478"
+  },
+  {
+   "path": "config/justenoughbreeding-offsets.json",
+   "size": 1713,
+   "sha1": "a04d7466ce011ea35b91e5debe2bb00d43f0bc54"
+  },
+  {
+   "path": "config/kaleidoscope_chinesefood-client.toml",
+   "size": 1331,
+   "sha1": "34c71ad93be1590f73d1858102a7442285bf0654"
+  },
+  {
+   "path": "config/kaleidoscope_chinesefood-common.toml",
+   "size": 93,
+   "sha1": "3df059ecf40b6a1a5f07fc3478d153d18799f0ed"
+  },
+  {
+   "path": "config/kaleidoscope_compat-common.toml",
+   "size": 2498,
+   "sha1": "0bd3a1b86ab681ce4b3d5cbde9120d250208563d"
+  },
+  {
+   "path": "config/kaleidoscope_cookery-client.toml",
+   "size": 118,
+   "sha1": "4f9e4523766949c84becfa0502aedc3217639c16"
+  },
+  {
+   "path": "config/kaleidoscope_cookery-common.toml",
+   "size": 1227,
+   "sha1": "7a9af9c75d4d15f024e73c42b81e4b75ee8aae7e"
+  },
+  {
+   "path": "config/kaleidoscope_dim_wine-common.toml",
+   "size": 3275,
+   "sha1": "b57943d5e102bc91ab4f910f316e1855faf51034"
+  },
+  {
+   "path": "config/kaleidoscope_doll-common.toml",
+   "size": 1463,
+   "sha1": "4b98467fe83a6a5d3f364ed602cf869e2fd632b0"
+  },
+  {
+   "path": "config/kaleidoscope_end-common.toml",
+   "size": 352,
+   "sha1": "c9028b23b863e24c43ad633f3bb1f2bd87bf5574"
+  },
+  {
+   "path": "config/kaleidoscope_nether-common.toml",
+   "size": 1030,
+   "sha1": "5887c83637499bc946d1011d01b339f2a9bccf9d"
+  },
+  {
+   "path": "config/kaleidoscope_tavern-common.toml",
+   "size": 871,
+   "sha1": "c3baa081ae7a672b81ae40c3a6ef3e743d94b73e"
+  },
+  {
+   "path": "config/kaleidoscope_world_liquor-common.toml",
+   "size": 132,
+   "sha1": "192093799c6189e111a52df24f65e8387d349ddd"
+  },
+  {
+   "path": "config/kaletaold-common.toml",
+   "size": 297,
+   "sha1": "96606b42117e832aeeeb364cbd7a88a5a621b385"
+  },
+  {
+   "path": "config/kreno.yaml",
+   "size": 454,
+   "sha1": "ebe6388764230e6ea52d723e463486814d26a226"
+  },
+  {
+   "path": "config/letmedespawn.json",
+   "size": 72,
+   "sha1": "ba4cd7604f0df79fb6d4085e63db0ef169b9bdfd"
+  },
+  {
+   "path": "config/libjf-config-core-v1.json5",
+   "size": 27,
+   "sha1": "271b6646c7dc56d1565752874f37b9ebdccf5cde"
+  },
+  {
+   "path": "config/libjf-translate-v1.json5",
+   "size": 138,
+   "sha1": "a742a06643787dfe45157c233fe5fd28ea7bd646"
+  },
+  {
+   "path": "config/libjf-web-v0.json5",
+   "size": 116,
+   "sha1": "5789f5c5b35f96c855705521cb9269892d4a11a4"
+  },
+  {
+   "path": "config/lightload.properties",
+   "size": 877,
+   "sha1": "f204bd6e91b378305edb331409f18e38bdfa86db"
+  },
+  {
+   "path": "config/lightspeed-common.toml",
+   "size": 1273,
+   "sha1": "63b916504aef75ad9adbf5ffdf7ac3c582676ff5"
+  },
+  {
+   "path": "config/lithium.properties",
+   "size": 349,
+   "sha1": "caa8f980d4609a8e939991dcaebf63ab6b350887"
+  },
+  {
+   "path": "config/lrtactical-client.toml",
+   "size": 199,
+   "sha1": "ae44fb232842fa6ea472301b820880943379a2e6"
+  },
+  {
+   "path": "config/lrtactical-common.toml",
+   "size": 360,
+   "sha1": "24b510867e05d2f4f97fcfb774446058c085a88b"
+  },
+  {
+   "path": "config/mafglib.json",
+   "size": 149,
+   "sha1": "38d9e77318ca57d5161d2aa76f26e0263dfa7f0e"
+  },
+  {
+   "path": "config/modernfix-common.toml",
+   "size": 107,
+   "sha1": "046452d3af87f5c1fd5de5650e3d1b73c930fd92"
+  },
+  {
+   "path": "config/modernfix-mixins.properties",
+   "size": 6699,
+   "sha1": "22d8229f33e79f20091bf9e380e1cf73d42aa1f5"
+  },
+  {
+   "path": "config/modmenu.json",
+   "size": 814,
+   "sha1": "7e4d498194b4cfea3ac311623fe09a3fa2927860"
+  },
+  {
+   "path": "config/mod_menu-client.toml",
+   "size": 2643,
+   "sha1": "75eab7dcf5701376a7f1a3ee35ac69f3bd417d71"
+  },
+  {
+   "path": "config/MouseTweaks.cfg",
+   "size": 135,
+   "sha1": "651b3e4db2d430dc1da3566b2984b264061a6794"
+  },
+  {
+   "path": "config/mynethersdelight-common.toml",
+   "size": 1914,
+   "sha1": "109851d6788cf395f08ae648fac20bb5f33abf91"
+  },
+  {
+   "path": "config/netmusic-common.toml",
+   "size": 1464,
+   "sha1": "774530aba6f706934f33cc9cebf2da41691088d5"
+  },
+  {
+   "path": "config/netmusicbetterlogin-common.toml",
+   "size": 160,
+   "sha1": "4cd1efe37cdbaadd36bf870730ca6b7159cb7434"
+  },
+  {
+   "path": "config/netmusiccanneedqq-client.toml",
+   "size": 301,
+   "sha1": "c5f32f434d68c0e2b5d863f563e37cef1445f646"
+  },
+  {
+   "path": "config/netmusiccanneedqq-common.toml",
+   "size": 222,
+   "sha1": "149bc89d23ce1655789a2177b48071329a8b5315"
+  },
+  {
+   "path": "config/net_music_login_need.toml",
+   "size": 2585,
+   "sha1": "ced2615b42676310f243829d0845d6ce5bbbdaf0"
+  },
+  {
+   "path": "config/notenoughanimations.json",
+   "size": 3302,
+   "sha1": "b4fda602e4c6b0ee19aa1970394efb678387b571"
+  },
+  {
+   "path": "config/notenoughcrashes.json",
+   "size": 156,
+   "sha1": "2b792fb7eb312e343c5f5fae080e967de0aae1f7"
+  },
+  {
+   "path": "config/oculus.properties",
+   "size": 270,
+   "sha1": "fcdf4bcddfd0f5cff4849d433842d524799c3685"
+  },
+  {
+   "path": "config/overloadedarmorbar-client.toml",
+   "size": 271,
+   "sha1": "1974c03f10e1b1d6bd09dafefb656d70d3fd6045"
+  },
+  {
+   "path": "config/packetfixer.properties",
+   "size": 488,
+   "sha1": "9cf751d1a187c8f96ba22886977e803914ec19dc"
+  },
+  {
+   "path": "config/particle_core_config.toml",
+   "size": 318,
+   "sha1": "a8853c0bcb580b961fc0b2651a0497acceb9bffa"
+  },
+  {
+   "path": "config/particle_core_config.toml.bak-20261224-205401",
+   "size": 306,
+   "sha1": "43e6c438d51b00a097df56f6625d62bd3ce8029a"
+  },
+  {
+   "path": "config/particle_core_disabled_optimizations_v2.json",
+   "size": 1558,
+   "sha1": "b4bf74388de7da02460fe124655439bfbcf2c29a"
+  },
+  {
+   "path": "config/polymorph-integrations.toml",
+   "size": 333,
+   "sha1": "d55bad6049b27267217efb2e12c1f4ac0058f35b"
+  },
+  {
+   "path": "config/ponder-client.toml",
+   "size": 619,
+   "sha1": "0b19ea00344a54de06114aa1a0f1d4bec95782d1"
+  },
+  {
+   "path": "config/railways-client.toml",
+   "size": 1979,
+   "sha1": "18179635e82a97210ca9925106808987e6c37236"
+  },
+  {
+   "path": "config/railways-common.toml",
+   "size": 337,
+   "sha1": "84c59bd1047708357987030f4b89caf0bb5dc030"
+  },
+  {
+   "path": "config/refinedstorage-client.toml",
+   "size": 831,
+   "sha1": "ec730f7a342e27417c0a6149ac6738baa64057ec"
+  },
+  {
+   "path": "config/RuOK.toml",
+   "size": 1673,
+   "sha1": "9969d86a9ec19213be1b792288d95f7b2037bfb7"
+  },
+  {
+   "path": "config/rusticdelight-common.toml",
+   "size": 2664,
+   "sha1": "b491a61d091690d9b74de918051151ae8a781eca"
+  },
+  {
+   "path": "config/saturn-optimizations.toml",
+   "size": 445,
+   "sha1": "17fb4fe9d04bcbe01b3a569885c510bf5168cc7e"
+  },
+  {
+   "path": "config/searchonmcmod-client.toml",
+   "size": 201,
+   "sha1": "5bec6db1488120edea9bdea98a3d18fdd94a6b81"
+  },
+  {
+   "path": "config/sidebar_buttons.json",
+   "size": 260,
+   "sha1": "0fe5cb49be8317e919c96cb8e683a1c12d584269"
+  },
+  {
+   "path": "config/skinlayers.json",
+   "size": 497,
+   "sha1": "9552e0366319f47881639dbcb36713bbfad98a58"
+  },
+  {
+   "path": "config/smoothboot.json",
+   "size": 197,
+   "sha1": "47986f24a590321925803a7f4fdb9273ad7da836"
+  },
+  {
+   "path": "config/smsn.json",
+   "size": 1499,
+   "sha1": "12b3d16f23f276d138b059dfd3bf420bfe16f596"
+  },
+  {
+   "path": "config/sodium-extra-options.json",
+   "size": 1502,
+   "sha1": "9043baa90fd1ab42e6b0c569e5972cacbb7d1dd0"
+  },
+  {
+   "path": "config/sodium-extra.properties",
+   "size": 360,
+   "sha1": "e90b2514226a0624cf42112b42477f9872598b89"
+  },
+  {
+   "path": "config/sodiumdynamiclights-client.toml",
+   "size": 659,
+   "sha1": "6cc0f822d81b95d1c458dfef92ba5a1daae9053b"
+  },
+  {
+   "path": "config/sodiumdynamiclights-client.toml.bak",
+   "size": 659,
+   "sha1": "6cc0f822d81b95d1c458dfef92ba5a1daae9053b"
+  },
+  {
+   "path": "config/sodiumextras-client.toml",
+   "size": 4964,
+   "sha1": "5b0bb6856570b5479ad7038136629e86ea3e161b"
+  },
+  {
+   "path": "config/sophisticatedbackpacks-common.toml",
+   "size": 122,
+   "sha1": "300cb0348cbb41fb48bab6849802495881fc9b93"
+  },
+  {
+   "path": "config/sophisticatedcore-client.toml",
+   "size": 478,
+   "sha1": "235f9d3d77f6fa349bd2381f78e231103e8a54c6"
+  },
+  {
+   "path": "config/sophisticatedcore-common.toml",
+   "size": 11162,
+   "sha1": "1b3f13adef23f6a367c16c7a76b581a73701e126"
+  },
+  {
+   "path": "config/sophisticatedstorage-client.toml",
+   "size": 652,
+   "sha1": "dfd297eced523cfe305a0a4baf2a7eec46db4f1f"
+  },
+  {
+   "path": "config/sophisticatedstorage-common.toml",
+   "size": 190,
+   "sha1": "45f525ee208d709040d62c855dd62836015c21a6"
+  },
+  {
+   "path": "config/statuseffectbars-client.toml",
+   "size": 2960,
+   "sha1": "7100d9ec8df2169885cd8c156f2138171e7a87fe"
+  },
+  {
+   "path": "config/swordblockingmechanics-client.toml",
+   "size": 473,
+   "sha1": "8b5cda4719f401d78c02661ccbc5f976b3696407"
+  },
+  {
+   "path": "config/swordblockingmechanics-server.toml",
+   "size": 1876,
+   "sha1": "707f2938b13a87713718edb50f2a5288ed123e43"
+  },
+  {
+   "path": "config/tacz-client.toml",
+   "size": 3712,
+   "sha1": "551bec540e3c9de9015c3dfb5442847355fdcd8b"
+  },
+  {
+   "path": "config/tacz-common.toml",
+   "size": 2172,
+   "sha1": "3b38286be20f8ca134c98a7bdf919c97bd0ff095"
+  },
+  {
+   "path": "config/tips.json",
+   "size": 274,
+   "sha1": "0a389541fb7ce14df996116df1acce5cbca8768a"
+  },
+  {
+   "path": "config/tmrv_plugins.json5",
+   "size": 165,
+   "sha1": "68f24615533216a59f235eacff9c238735917277"
+  },
+  {
+   "path": "config/toms_storage-common.toml",
+   "size": 910,
+   "sha1": "5a049c03ee3b4126efb9937c0f86c8e74baed8f0"
+  },
+  {
+   "path": "config/transition.json",
+   "size": 97,
+   "sha1": "8b50cd4b9956dc3443acd38e47f80e23ff7712f5"
+  },
+  {
+   "path": "config/trender.json",
+   "size": 44,
+   "sha1": "8b2dd1fd2ca9c7dc83354cd2c649c486864cea76"
+  },
+  {
+   "path": "config/tweakerge.json",
+   "size": 23053,
+   "sha1": "a795d559315348115f9294a8a5ada22b3a3d035d"
+  },
+  {
+   "path": "config/tweakermore.json",
+   "size": 39751,
+   "sha1": "7c2e7e17bcf9d5bcf1dbee27350dee5d877534b3"
+  },
+  {
+   "path": "config/uncrafting_table-common.toml",
+   "size": 696,
+   "sha1": "e9f63807ab2b00df5e9945d7ef543d080ea78c4b"
+  },
+  {
+   "path": "config/voicechat-client.toml",
+   "size": 94,
+   "sha1": "6a87c562a167f9b5faf95bf1f446422f887ff96a"
+  },
+  {
+   "path": "config/watut-client.toml",
+   "size": 3236,
+   "sha1": "33ae71610a948dcf58759ce195a4e7dd404ae522"
+  },
+  {
+   "path": "config/watut-common.toml",
+   "size": 154,
+   "sha1": "d3e0021b6085144229ef72fe350a0fcd4bda4a41"
+  },
+  {
+   "path": "config/watut-item-arm-adjustments.json",
+   "size": 3367,
+   "sha1": "2cfa88c57c35df26af1391acb7f2f8eb8abd53ab"
+  },
+  {
+   "path": "config/watut-server.toml",
+   "size": 2880,
+   "sha1": "d2f0dac6010bcb94c8a46e71f609aeb6b3acc53d"
+  },
+  {
+   "path": "config/waveycapes.json",
+   "size": 212,
+   "sha1": "ca3f4ea13f70bdcbee4c9bf761a448fec5466067"
+  },
+  {
+   "path": "config/webdisplays_client.toml",
+   "size": 1291,
+   "sha1": "f22736e478fc9ea8004cec1de717f867f9872696"
+  },
+  {
+   "path": "config/webdisplays_common.toml",
+   "size": 1243,
+   "sha1": "486f48c1856bc9fc16092870a162e3773f57984d"
+  },
+  {
+   "path": "config/xaerohud.txt",
+   "size": 122,
+   "sha1": "8ac60b0520871a204bd0bcd6da40cc95cf8fa7df"
+  },
+  {
+   "path": "config/xaeropatreon.txt",
+   "size": 0,
+   "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+   "path": "config/xaeroplus.txt",
+   "size": 4749,
+   "sha1": "834389924dd90456bdfe857f4e7bcbf50a25db85"
+  },
+  {
+   "path": "config/yacl.json5",
+   "size": 35,
+   "sha1": "ef6eac77bc8ec50971872b820002db7227ece802"
+  },
+  {
+   "path": "config/zfastnoise.mixin.properties",
+   "size": 80,
+   "sha1": "3c6d2bcb0868c0ccc49245b2a7b3e7ab7f61e5e3"
+  },
+  {
+   "path": "config/easytier_go/autostart.json",
+   "size": 127,
+   "sha1": "1cff472756771924aafd65ea0057c5a0ede16276"
+  },
+  {
+   "path": "config/easytier_go/bin/easytier-cli.exe",
+   "size": 9973248,
+   "sha1": "21c43513f7a88957340449307fb17a5312c5b6d4"
+  },
+  {
+   "path": "config/easytier_go/bin/easytier-core.exe",
+   "size": 24395776,
+   "sha1": "48d0cc5a6d6b8e951146f02b5c2f1313f8b4a989"
+  },
+  {
+   "path": "config/easytier_go/bin/easytier-web-embed.exe",
+   "size": 24742912,
+   "sha1": "3eddf87ed1c5647a906c8c0323589b16966f106c"
+  },
+  {
+   "path": "config/easytier_go/bin/easytier-web.exe",
+   "size": 21818368,
+   "sha1": "c516d6e81e03bfe31834de44fb90ad54ebfc3295"
+  },
+  {
+   "path": "config/easytier_go/bin/Packet.dll",
+   "size": 220032,
+   "sha1": "c57677ae5bac28fd03dc24419dffc610221fce34"
+  },
+  {
+   "path": "config/easytier_go/bin/version.txt",
+   "size": 6,
+   "sha1": "8c5c17e3cf051815ff88c66eee201c5ce0fe0266"
+  },
+  {
+   "path": "config/easytier_go/bin/WinDivert64.sys",
+   "size": 94144,
+   "sha1": "4c9b9c74529399abacc2284de1dead5f2332ee9b"
+  },
+  {
+   "path": "config/easytier_go/bin/wintun.dll",
+   "size": 427552,
+   "sha1": "647eb6588b149efe2477fd192c8cab74d018d8ef"
+  },
+  {
+   "path": "config/easytier_go/configs/MCAC-Server.toml",
+   "size": 504,
+   "sha1": "c5bd083e08d6794732f1c48c584ef711fde08b74"
+  },
+  {
+   "path": "config/mcef/mcef.properties",
+   "size": 139,
+   "sha1": "185a1429250de472b21ddc2798d4259dd56b4505"
+  },
+  {
+   "path": "config/mcef/mcef.properties.bak",
+   "size": 139,
+   "sha1": "185a1429250de472b21ddc2798d4259dd56b4505"
+  }
+ ]
+}

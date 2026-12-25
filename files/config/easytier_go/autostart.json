@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "configName": "MCAC-Server",
+  "autoTunnel": true,
+  "serverPortForward": true,
+  "virtualPort": 25565
+}

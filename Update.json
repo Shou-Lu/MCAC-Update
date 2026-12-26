@@ -1,6 +1,6 @@
 {
- "version": 6,
- "note": "MCAC modpack manifest (v4 根目录布局)",
+ "version": 1,
+ "note": "MCAC modpack manifest (V1)",
  "obsolete": [],
  "extra": {
   "mcefLibraries": {

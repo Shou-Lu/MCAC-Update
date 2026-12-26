@@ -1,7 +1,12 @@
 {
- "version": 2,
+ "version": 3,
  "note": "MCAC modpack manifest",
  "obsolete": [],
+ "extra": {
+  "mcefLibrariesUrl": "files/addons/mcef-libraries-windows_amd64.tar.gz",
+  "mcefLibrariesSha256Url": "files/addons/mcef-libraries-windows_amd64.tar.gz.sha256",
+  "patchPackJar": "files/mods/MCAC_Patch_pack.jar"
+ },
  "files": [
   {
    "path": "mods/0Pack2Reload-Forge-1.20.1-1.0.1.jar",
@@ -964,41 +969,6 @@
    "sha1": "984f774e71790deaec674c7587bd24e0711871b2"
   },
   {
-   "path": "defaultconfigs/ftbessentials-server.snbt",
-   "size": 237,
-   "sha1": "c34391925077ffa06f8351d074281ba9661bc640"
-  },
-  {
-   "path": "defaultconfigs/createultimine/createultimine-server.snbt",
-   "size": 187,
-   "sha1": "4cffd2a021c22f25e64dba7388364210c1cf913a"
-  },
-  {
-   "path": "defaultconfigs/ftbchunks/client-config.snbt",
-   "size": 163,
-   "sha1": "3fd4a46d41732edd1bae7192b8265a52c1be85ef"
-  },
-  {
-   "path": "defaultconfigs/ftbchunks/ftbchunks-world.snbt",
-   "size": 181,
-   "sha1": "9eacdd0ab992381e8942d0d27b0c54b3abbeb131"
-  },
-  {
-   "path": "defaultconfigs/ftblibrary/ftblibrary-client.snbt",
-   "size": 157,
-   "sha1": "991fe2ed7f037250d4de9696cbccb4e6facb4753"
-  },
-  {
-   "path": "defaultconfigs/ftbultimine/ftbultimine-client.snbt",
-   "size": 158,
-   "sha1": "a941713d1967797f43a95bc314d39fd2c7eabc86"
-  },
-  {
-   "path": "defaultconfigs/ftbultimine/ftbultimine-server.snbt",
-   "size": 184,
-   "sha1": "e2e3b660cc3d64a78049ddbc62e0ea6d0dcda4c6"
-  },
-  {
    "path": "config/easytier_go/autostart.json",
    "size": 127,
    "sha1": "1cff472756771924aafd65ea0057c5a0ede16276"
@@ -1052,6 +1022,66 @@
    "path": "config/mcef/mcef.properties",
    "size": 139,
    "sha1": "185a1429250de472b21ddc2798d4259dd56b4505"
+  },
+  {
+   "path": "defaultconfigs/ftbessentials-server.snbt",
+   "size": 237,
+   "sha1": "c34391925077ffa06f8351d074281ba9661bc640"
+  },
+  {
+   "path": "defaultconfigs/createultimine/createultimine-server.snbt",
+   "size": 187,
+   "sha1": "4cffd2a021c22f25e64dba7388364210c1cf913a"
+  },
+  {
+   "path": "defaultconfigs/ftbchunks/client-config.snbt",
+   "size": 163,
+   "sha1": "3fd4a46d41732edd1bae7192b8265a52c1be85ef"
+  },
+  {
+   "path": "defaultconfigs/ftbchunks/ftbchunks-world.snbt",
+   "size": 181,
+   "sha1": "9eacdd0ab992381e8942d0d27b0c54b3abbeb131"
+  },
+  {
+   "path": "defaultconfigs/ftblibrary/ftblibrary-client.snbt",
+   "size": 157,
+   "sha1": "991fe2ed7f037250d4de9696cbccb4e6facb4753"
+  },
+  {
+   "path": "defaultconfigs/ftbultimine/ftbultimine-client.snbt",
+   "size": 158,
+   "sha1": "a941713d1967797f43a95bc314d39fd2c7eabc86"
+  },
+  {
+   "path": "defaultconfigs/ftbultimine/ftbultimine-server.snbt",
+   "size": 184,
+   "sha1": "e2e3b660cc3d64a78049ddbc62e0ea6d0dcda4c6"
+  },
+  {
+   "path": "PCL/config.json",
+   "size": 36,
+   "sha1": "f6d043546383e0c545caa8d9b1af99dffb20637d"
+  },
+  {
+   "path": "PCL/Setup.ini",
+   "size": 379,
+   "sha1": "044d737c038c6ec90c4243b6b0d96d2b13f74d7a"
+  },
+  {
+   "path": "MCAC.jar",
+   "size": 23028853,
+   "sha1": "0c3ec587af28e5a785c0b4a7b8a30f9a8f78f838"
+  },
+  {
+   "path": "MCAC.json",
+   "size": 63292,
+   "sha1": "12bd5034c7591cf2c2d4344067c66b67a3d379c7"
+  },
+  {
+   "path": "servers.dat",
+   "size": 21951,
+   "sha1": "491ae4dab22eb760d300ec22e8b4493c01f83bdb"
   }
  ]
 }

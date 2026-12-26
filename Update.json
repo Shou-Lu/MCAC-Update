@@ -21,7 +21,13 @@
    "target": "mods/mcef-libraries",
    "note": "MCEF/JCEF 本地库离线包(分片); 缺失或损坏时更新器自动下载拼接解压(补丁包 McefOfflineMixin 依赖它)"
   },
-  "patchPackJar": "mods/MCAC_Patch_pack.jar"
+  "patchPackJar": "mods/MCAC_Patch_pack.jar",
+  "configZip": {
+   "path": "addons/config.zip",
+   "size": 33580706,
+   "sha1": "cacc497a9053ed6e556e4d83b297cd831bfbf9c7",
+   "note": "config 分类打包(zip); 更新器与单文件下载同时进行, 谁先完成用谁"
+  }
  },
  "files": [
   {

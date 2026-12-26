@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "note": "MCAC modpack manifest (v4 根目录布局)",
  "obsolete": [],
  "extra": {
@@ -1083,26 +1083,6 @@
    "path": "defaultconfigs/ftbultimine/ftbultimine-server.snbt",
    "size": 184,
    "sha1": "e2e3b660cc3d64a78049ddbc62e0ea6d0dcda4c6"
-  },
-  {
-   "path": "PCL/config.json",
-   "size": 36,
-   "sha1": "f6d043546383e0c545caa8d9b1af99dffb20637d"
-  },
-  {
-   "path": "PCL/config.v1.yml",
-   "size": 577,
-   "sha1": "15a74f554b3ae176a09d02646d2321c926896c61"
-  },
-  {
-   "path": "PCL/Logo.png",
-   "size": 1934314,
-   "sha1": "63bf8b6b5959b644a3d8d61131ad6e5a90cf9608"
-  },
-  {
-   "path": "PCL/Setup.ini",
-   "size": 379,
-   "sha1": "044d737c038c6ec90c4243b6b0d96d2b13f74d7a"
   },
   {
    "path": "resourcepacks/Changed-special.zip",

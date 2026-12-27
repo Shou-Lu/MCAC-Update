@@ -1,7 +1,15 @@
 {
  "version": 1,
  "note": "MCAC modpack manifest (V1)",
- "obsolete": [],
+ "obsolete": [
+  "resourcepacks/Changed-special.zip",
+  "resourcepacks/Dramatic Skys Demo 1.5.3.36.6.zip",
+  "resourcepacks/Fancy Crops v1.3.zip",
+  "resourcepacks/Fresh Food.zip",
+  "resourcepacks/Just Fancy Torches v3.2.zip",
+  "resourcepacks/ProgrammerArtFix-6.2.zip",
+  "resourcepacks/Unique Dark - Lite - 1.20.1.zip"
+ ],
  "extra": {
   "mcefLibraries": {
    "parts": [

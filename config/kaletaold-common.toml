@@ -1,0 +1,10 @@
+
+#森罗物语：老牌酒馆 - 酿酒桶加速配置
+[brew_speed]
+	#达到最大速度加成所需的酿酒次数（默认5次，范围1~100）
+	#Range: 1 ~ 100
+	maxBrewCountForSpeed = 5
+	#最大速度加成百分比（默认25%，范围1~100）
+	#Range: 1 ~ 100
+	maxSpeedPercent = 25
+

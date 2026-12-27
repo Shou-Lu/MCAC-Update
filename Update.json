@@ -8,16 +8,16 @@
     {
      "path": "addons/mcef-libraries-windows_amd64.zip.part1",
      "size": 83886080,
-     "sha1": "66438c040b73982dba5361a9b2853a1318940cd4"
+     "sha1": "310d907cdc68b44b55ecbbc86381e541bb9925ad"
     },
     {
      "path": "addons/mcef-libraries-windows_amd64.zip.part2",
      "size": 43884570,
-     "sha1": "b695d7ec790aba1e3c84a0a1e41568447de4acf2"
+     "sha1": "aab8e65adec87f5ab163882da040278289acc604"
     }
    ],
    "size": 127770650,
-   "sha1": "7a2b3c4906954d25930592e66023586b5be94ada",
+   "sha1": "1e69a1d5c3c742f084685a96a09955ae2abbd7b6",
    "target": "mods/mcef-libraries",
    "note": "MCEF/JCEF 本地库离线包(分片); 缺失或损坏时更新器自动下载拼接解压(补丁包 McefOfflineMixin 依赖它)"
   },
@@ -959,6 +959,11 @@
    "path": "mods/statuseffectbars-1.20.1-Forge-1.0.3.jar",
    "size": 212980,
    "sha1": "342702843a5e15e05149bc791699464cf57bd893"
+  },
+  {
+   "path": "mods/taczaddon-1.1.8.3-forge-1.20.1.jar",
+   "size": 495813,
+   "sha1": "c8143ed7a91800044166dbb0a6de98e37f9dd441"
   },
   {
    "path": "mods/uncrafting_table-1.20.1-forge-1.1.0.jar",

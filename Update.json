@@ -8,16 +8,16 @@
     {
      "path": "addons/mcef-libraries-windows_amd64.zip.part1",
      "size": 83886080,
-     "sha1": "310d907cdc68b44b55ecbbc86381e541bb9925ad"
+     "sha1": "ac626a603cb827ff5fef10fa6202650bd85b0451"
     },
     {
      "path": "addons/mcef-libraries-windows_amd64.zip.part2",
-     "size": 43884570,
-     "sha1": "aab8e65adec87f5ab163882da040278289acc604"
+     "size": 43878949,
+     "sha1": "b3582b5c61dc6e35b52518e74ccda5bfacd75c6c"
     }
    ],
-   "size": 127770650,
-   "sha1": "1e69a1d5c3c742f084685a96a09955ae2abbd7b6",
+   "size": 127765029,
+   "sha1": "d5e39b1d95a79cb537424b04d82ba00209979337",
    "target": "mods/mcef-libraries",
    "note": "MCEF/JCEF 本地库离线包(分片); 缺失或损坏时更新器自动下载拼接解压(补丁包 McefOfflineMixin 依赖它)"
   },
@@ -1101,39 +1101,9 @@
    "sha1": "e2e3b660cc3d64a78049ddbc62e0ea6d0dcda4c6"
   },
   {
-   "path": "resourcepacks/Changed-special.zip",
-   "size": 5135508,
-   "sha1": "e8b3bd69679b469a644597d66608f702afa329f8"
-  },
-  {
-   "path": "resourcepacks/Dramatic Skys Demo 1.5.3.36.6.zip",
-   "size": 13912171,
-   "sha1": "8953223ba4d04261917b2e29bdcc1841297a5efa"
-  },
-  {
-   "path": "resourcepacks/Fancy Crops v1.3.zip",
-   "size": 92779,
-   "sha1": "788e5169eb064b696b2e20d4c5d998cceb387a2e"
-  },
-  {
-   "path": "resourcepacks/Fresh Food.zip",
-   "size": 1393149,
-   "sha1": "1f9c35b4a897b2fd0a97b21658207195d5f554dd"
-  },
-  {
-   "path": "resourcepacks/Just Fancy Torches v3.2.zip",
-   "size": 214729,
-   "sha1": "bab677a5a48af44f39f846616f80053127ad292c"
-  },
-  {
-   "path": "resourcepacks/ProgrammerArtFix-6.2.zip",
-   "size": 725269,
-   "sha1": "2da2d81fd3b4255cbba7f881132ce215bc9027f7"
-  },
-  {
-   "path": "resourcepacks/Unique Dark - Lite - 1.20.1.zip",
-   "size": 8154670,
-   "sha1": "575a3ed5e581a806ba9e9cc80e02d56f539dcc3d"
+   "path": "resourcepacks/MCAC Server modpack.zip",
+   "size": 29649459,
+   "sha1": "1d9335de781b13c860a3789c1ff42d2bffadaf7b"
   },
   {
    "path": "shaderpacks/BSL_v8.4.zip",

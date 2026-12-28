@@ -1,5 +1,6 @@
 {
- "version": "V2.4",
+ "version": 1,
+ "pack_version": "V2.4",
  "hot_update": false,
  "note": "MCAC modpack manifest (V2.4)",
  "obsolete": [
@@ -33,8 +34,8 @@
   "patchPackJar": "mods/MCAC_Patch_pack.jar",
   "configZip": {
    "path": "addons/config.zip",
-   "size": 33819472,
-   "sha1": "dbcb4ded285633b182d4a56567665af0891d097c",
+   "size": 33819473,
+   "sha1": "40eab21a583a3c896126a4bf4f56a651252d238b",
    "note": "config 分类打包(zip); 更新器与单文件下载同时进行, 谁先完成用谁"
   }
  },
@@ -1642,7 +1643,7 @@
   {
    "path": "config/oculus.properties",
    "size": 271,
-   "sha1": "da2d7d162c5415bfc0f77f2b4d0138ffd3641ae9"
+   "sha1": "d305a6bd8fde7cca9e61bd5eae42e34cfe4ce524"
   },
   {
    "path": "config/overloadedarmorbar-client.toml",
@@ -1652,7 +1653,7 @@
   {
    "path": "config/packetfixer.properties",
    "size": 488,
-   "sha1": "b0c9aa5ede49d425d3996100184089fa81dcdab2"
+   "sha1": "c0a5486279713e24098d6e9b5d2b9e3c06e8b919"
   },
   {
    "path": "config/particle_core_config.toml",
@@ -1917,7 +1918,7 @@
   {
    "path": "config/zfastnoise.mixin.properties",
    "size": 80,
-   "sha1": "c053caf405f8841e9dc6b9103cd97416041a885f"
+   "sha1": "23024bd9d34dbc3f6482c812f0ebe285b0281545"
   },
   {
    "path": "config/ali/ali_common.json",
@@ -1927,7 +1928,7 @@
   {
    "path": "config/asyncparticles/asyncparticles-mixin.properties",
    "size": 2141,
-   "sha1": "65c143c927659a8097e203218c5b43d900f02f8d"
+   "sha1": "ee4c693bead51e60ce1863fe5ef6099bd5a4e7a9"
   },
   {
    "path": "config/asyncparticles/asyncparticles.json",
@@ -2137,7 +2138,7 @@
   {
    "path": "config/fabric/indigo-renderer.properties",
    "size": 290,
-   "sha1": "a20c647e85ab772310716dab2981fe2e825eaf22"
+   "sha1": "50d6e3c5cf2285cebfd85ee69cdede128f77b36a"
   },
   {
    "path": "config/forgematica/forgematica_10.126.126.1_25565.json",

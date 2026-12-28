@@ -1,6 +1,7 @@
 {
- "version": 1,
- "note": "MCAC modpack manifest (V1)",
+ "version": "V2.4",
+ "hot_update": false,
+ "note": "MCAC modpack manifest (V2.4)",
  "obsolete": [
   "resourcepacks/Changed-special.zip",
   "resourcepacks/Dramatic Skys Demo 1.5.3.36.6.zip",
@@ -32,8 +33,8 @@
   "patchPackJar": "mods/MCAC_Patch_pack.jar",
   "configZip": {
    "path": "addons/config.zip",
-   "size": 33817963,
-   "sha1": "4c92a9d7414548bfcc629919b6845c7da5a09660",
+   "size": 33819472,
+   "sha1": "dbcb4ded285633b182d4a56567665af0891d097c",
    "note": "config 分类打包(zip); 更新器与单文件下载同时进行, 谁先完成用谁"
   }
  },
@@ -1641,7 +1642,7 @@
   {
    "path": "config/oculus.properties",
    "size": 271,
-   "sha1": "42231e92ef6f3f963353629979628d095f022a38"
+   "sha1": "da2d7d162c5415bfc0f77f2b4d0138ffd3641ae9"
   },
   {
    "path": "config/overloadedarmorbar-client.toml",
@@ -1651,7 +1652,7 @@
   {
    "path": "config/packetfixer.properties",
    "size": 488,
-   "sha1": "e172726611b9689bd76de75dd849073d4ad5f83e"
+   "sha1": "b0c9aa5ede49d425d3996100184089fa81dcdab2"
   },
   {
    "path": "config/particle_core_config.toml",
@@ -1687,6 +1688,11 @@
    "path": "config/refinedstorage-client.toml",
    "size": 831,
    "sha1": "ec730f7a342e27417c0a6149ac6738baa64057ec"
+  },
+  {
+   "path": "config/renderpulse-client.toml",
+   "size": 3934,
+   "sha1": "189bf3ad68fd47e3bf2767f6a50b96caf20762e8"
   },
   {
    "path": "config/RuOK.toml",
@@ -1911,7 +1917,7 @@
   {
    "path": "config/zfastnoise.mixin.properties",
    "size": 80,
-   "sha1": "a79d6d630b3e91ab19bc515adcbbb2d56d55a526"
+   "sha1": "c053caf405f8841e9dc6b9103cd97416041a885f"
   },
   {
    "path": "config/ali/ali_common.json",
@@ -1921,7 +1927,7 @@
   {
    "path": "config/asyncparticles/asyncparticles-mixin.properties",
    "size": 2141,
-   "sha1": "d575d2aef01adb46166f62e0f5ac2c43024605ae"
+   "sha1": "65c143c927659a8097e203218c5b43d900f02f8d"
   },
   {
    "path": "config/asyncparticles/asyncparticles.json",
@@ -2131,7 +2137,7 @@
   {
    "path": "config/fabric/indigo-renderer.properties",
    "size": 290,
-   "sha1": "74ac3b18de4b176e897ff8499f8012d5dfc2a29b"
+   "sha1": "a20c647e85ab772310716dab2981fe2e825eaf22"
   },
   {
    "path": "config/forgematica/forgematica_10.126.126.1_25565.json",

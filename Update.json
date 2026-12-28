@@ -32,8 +32,8 @@
   "patchPackJar": "mods/MCAC_Patch_pack.jar",
   "configZip": {
    "path": "addons/config.zip",
-   "size": 33818035,
-   "sha1": "d9e9c06df259a06da428493565019a9ecd759459",
+   "size": 33817963,
+   "sha1": "4c92a9d7414548bfcc629919b6845c7da5a09660",
    "note": "config 分类打包(zip); 更新器与单文件下载同时进行, 谁先完成用谁"
   }
  },
@@ -954,6 +954,11 @@
    "sha1": "6268974fcb84a01d52b70a78232c2bd6f2a450f8"
   },
   {
+   "path": "mods/renderpulse-forge-1.20.1-3.1.5.jar",
+   "size": 298720,
+   "sha1": "4c39378cb384a441ef69a922b9a5073bc52a529c"
+  },
+  {
    "path": "mods/respackopts-4.6.2.jar",
    "size": 350174,
    "sha1": "549549119817b55a56aa2c58eacc0dd9051b52be"
@@ -1385,8 +1390,8 @@
   },
   {
    "path": "config/flywheel-client.toml",
-   "size": 627,
-   "sha1": "442c4331edc30b496fc5176ea841ee206bda527d"
+   "size": 634,
+   "sha1": "7ea7bc24e644318e222e560df18d8c0345e2b629"
   },
   {
    "path": "config/fml.toml",
@@ -1636,7 +1641,7 @@
   {
    "path": "config/oculus.properties",
    "size": 271,
-   "sha1": "fedd4aa5e50d50f7cac3bea5230cb897383e93ce"
+   "sha1": "42231e92ef6f3f963353629979628d095f022a38"
   },
   {
    "path": "config/overloadedarmorbar-client.toml",
@@ -1646,7 +1651,7 @@
   {
    "path": "config/packetfixer.properties",
    "size": 488,
-   "sha1": "6fde42210b08ebb0e584c3762f574a394ed45b4e"
+   "sha1": "e172726611b9689bd76de75dd849073d4ad5f83e"
   },
   {
    "path": "config/particle_core_config.toml",
@@ -1906,7 +1911,7 @@
   {
    "path": "config/zfastnoise.mixin.properties",
    "size": 80,
-   "sha1": "a9d04cc56841f5e577ed8bf2efecb84af903659c"
+   "sha1": "a79d6d630b3e91ab19bc515adcbbb2d56d55a526"
   },
   {
    "path": "config/ali/ali_common.json",
@@ -1916,7 +1921,7 @@
   {
    "path": "config/asyncparticles/asyncparticles-mixin.properties",
    "size": 2141,
-   "sha1": "022f7de615cb8659e1d1ddcb7ca0f1233cea644d"
+   "sha1": "d575d2aef01adb46166f62e0f5ac2c43024605ae"
   },
   {
    "path": "config/asyncparticles/asyncparticles.json",
@@ -2126,7 +2131,7 @@
   {
    "path": "config/fabric/indigo-renderer.properties",
    "size": 290,
-   "sha1": "9126a257e4c76cf0ac7a22447fc14b82fc6be88f"
+   "sha1": "74ac3b18de4b176e897ff8499f8012d5dfc2a29b"
   },
   {
    "path": "config/forgematica/forgematica_10.126.126.1_25565.json",
@@ -2466,7 +2471,7 @@
   {
    "path": "config/jei/world/server/Changed & Create - Forge 1_20_1 (LAN connection)/lookupHistory.ini",
    "size": 1109,
-   "sha1": "42514c6ca877938dacb8c75c819349dd4fed3aff"
+   "sha1": "e04e0a65abe7f0c46e64b0c44e0e2c3d313c3e27"
   },
   {
    "path": "config/l2_configs/l2library-client.toml",
@@ -2640,8 +2645,8 @@
   },
   {
    "path": "config/respackopts/_respackopts.conf",
-   "size": 186,
-   "sha1": "8fb87cc154724edf95e202f963188ef40ffa4af3"
+   "size": 89,
+   "sha1": "f8cb9fe523bc5d961151e92743f3bc06cc1dea72"
   },
   {
    "path": "config/sound_physics_remastered/occlusion.properties",

@@ -1,8 +1,8 @@
 {
  "version": 1,
- "pack_version": "V3.0",
+ "pack_version": "V2.5",
  "hot_update": false,
- "note": "MCAC modpack manifest (V3.0)",
+ "note": "MCAC modpack manifest (V2.5)",
  "obsolete": [
   "mods/MCAC-Update-1.0.0.jar",
   "mods/MCAC_Patch_pack.jar",
@@ -33,7 +33,7 @@
    "target": "mods/mcef-libraries",
    "note": "MCEF/JCEF 本地库离线包(分片); 缺失或损坏时更新器自动下载拼接解压(补丁包 McefOfflineMixin 依赖它)"
   },
-  "patchPackJar": "mods/MCAC-unified-3.0.0.jar",
+  "patchPackJar": "mods/MCAC-unified-2.5.0.jar",
   "configZip": {
    "path": "addons/config.zip",
    "size": 33819474,

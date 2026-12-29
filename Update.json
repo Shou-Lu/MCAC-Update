@@ -33,7 +33,7 @@
    "target": "mods/mcef-libraries",
    "note": "MCEF/JCEF 本地库离线包(分片); 缺失或损坏时更新器自动下载拼接解压(补丁包 McefOfflineMixin 依赖它)"
   },
-  "patchPackJar": "mods/MCAC-unified-2.5.0.jar",
+  "patchPackJar": "mods/MCAC MDUI-PFU.jar",
   "configZip": {
    "path": "addons/config.zip",
    "size": 33819474,

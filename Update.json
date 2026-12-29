@@ -1,9 +1,11 @@
 {
  "version": 1,
- "pack_version": "V2.4",
+ "pack_version": "V3.0",
  "hot_update": false,
- "note": "MCAC modpack manifest (V2.4)",
+ "note": "MCAC modpack manifest (V3.0)",
  "obsolete": [
+  "mods/MCAC-Update-1.0.0.jar",
+  "mods/MCAC_Patch_pack.jar",
   "resourcepacks/Changed-special.zip",
   "resourcepacks/Dramatic Skys Demo 1.5.3.36.6.zip",
   "resourcepacks/Fancy Crops v1.3.zip",
@@ -31,11 +33,11 @@
    "target": "mods/mcef-libraries",
    "note": "MCEF/JCEF 本地库离线包(分片); 缺失或损坏时更新器自动下载拼接解压(补丁包 McefOfflineMixin 依赖它)"
   },
-  "patchPackJar": "mods/MCAC_Patch_pack.jar",
+  "patchPackJar": "mods/MCAC-unified-3.0.0.jar",
   "configZip": {
    "path": "addons/config.zip",
-   "size": 33819473,
-   "sha1": "40eab21a583a3c896126a4bf4f56a651252d238b",
+   "size": 33819474,
+   "sha1": "ede538cd4ddb448edb930324de83d538cb9262ec",
    "note": "config 分类打包(zip); 更新器与单文件下载同时进行, 谁先完成用谁"
   }
  },
@@ -129,11 +131,6 @@
    "path": "mods/LatexsDelight-1.20.1-1.0.2.jar",
    "size": 346744,
    "sha1": "21124e1161f60e5794a8d106971499300dd60a4d"
-  },
-  {
-   "path": "mods/MCAC_Patch_pack.jar",
-   "size": 25796,
-   "sha1": "79cb0091bbc80a8023e0dbd5ca3483cc873d2308"
   },
   {
    "path": "mods/MaFgLib-0.1.14-mc1.20.1.jar",
@@ -1643,7 +1640,7 @@
   {
    "path": "config/oculus.properties",
    "size": 271,
-   "sha1": "d305a6bd8fde7cca9e61bd5eae42e34cfe4ce524"
+   "sha1": "9e6c224689df5b4fac31be86f00f382dea15fb4d"
   },
   {
    "path": "config/overloadedarmorbar-client.toml",
@@ -1653,7 +1650,7 @@
   {
    "path": "config/packetfixer.properties",
    "size": 488,
-   "sha1": "c0a5486279713e24098d6e9b5d2b9e3c06e8b919"
+   "sha1": "063540b2ada85626ae727b5f5cea13fad8ae0b21"
   },
   {
    "path": "config/particle_core_config.toml",
@@ -1692,8 +1689,8 @@
   },
   {
    "path": "config/renderpulse-client.toml",
-   "size": 3934,
-   "sha1": "189bf3ad68fd47e3bf2767f6a50b96caf20762e8"
+   "size": 3944,
+   "sha1": "be50c9500affc14cf0f399fb6276ebb8cab4ee24"
   },
   {
    "path": "config/RuOK.toml",
@@ -1918,7 +1915,7 @@
   {
    "path": "config/zfastnoise.mixin.properties",
    "size": 80,
-   "sha1": "23024bd9d34dbc3f6482c812f0ebe285b0281545"
+   "sha1": "bd533cbe1f132e1dac95e647d8d761d0ad7f43b6"
   },
   {
    "path": "config/ali/ali_common.json",
@@ -1928,7 +1925,7 @@
   {
    "path": "config/asyncparticles/asyncparticles-mixin.properties",
    "size": 2141,
-   "sha1": "ee4c693bead51e60ce1863fe5ef6099bd5a4e7a9"
+   "sha1": "0aa53d9aeed9cadef9b2f87531ca9d82f380a09f"
   },
   {
    "path": "config/asyncparticles/asyncparticles.json",
@@ -2138,7 +2135,7 @@
   {
    "path": "config/fabric/indigo-renderer.properties",
    "size": 290,
-   "sha1": "50d6e3c5cf2285cebfd85ee69cdede128f77b36a"
+   "sha1": "f6a919daf4994fe007f45695a208e9ea14d8fda0"
   },
   {
    "path": "config/forgematica/forgematica_10.126.126.1_25565.json",

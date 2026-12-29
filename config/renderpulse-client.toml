@@ -4,7 +4,7 @@
 	masterEnabled = true
 	#Allowed Values: BALANCED, ULTRA, OFF
 	activePreset = "BALANCED"
-	showProfilerHud = false
+	showProfilerHud = true
 
 [block_entity_culling]
 	enableBerLodCulling = true
@@ -74,7 +74,7 @@
 
 [upscaler]
 	#Allowed Values: OFF, QUALITY_85, BALANCED_75, PERFORMANCE_67
-	upscaleMode = "OFF"
+	upscaleMode = "PERFORMANCE_67"
 	#Range: 0.0 ~ 1.0
 	upscaleSharpness = 0.5
 

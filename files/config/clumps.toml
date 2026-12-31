@@ -1,0 +1,12 @@
+﻿# Clumps 配置 (经验球合并)
+# 参见: https://modrinth.com/mod/clumps
+
+# 经验球合并
+clumps {
+    # 启用合并
+    enabled = true
+    # 最大合并数量
+    max_clump_size = 64
+    # 合并范围 (格)
+    merge_radius = 2.5
+}

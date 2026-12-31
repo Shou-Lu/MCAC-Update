@@ -1,0 +1,23 @@
+﻿# Canary 配置 (Forge 优化模组)
+# 参见: https://modrinth.com/mod/canary
+
+# 性能优化开关
+optimizations {
+    # 启用所有优化
+    enabled = true
+    # 实体优化
+    entities = true
+    # 方块实体优化
+    block_entities = true
+    # 物理优化
+    physics = true
+    # 渲染优化
+    rendering = true
+}
+
+# 内存管理
+memory {
+    enabled = true
+    # 清理间隔 (ticks)
+    cleanup_interval = 6000
+}

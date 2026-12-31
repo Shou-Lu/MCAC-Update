@@ -819,6 +819,11 @@
    "sha1": "bada32b53873ce4121ffefb82ca804c94aef2e0b"
   },
   {
+   "path": "config/ferritecore.toml",
+   "size": 336,
+   "sha1": "f364703c9f01ff6c426970b795313995792ada23"
+  },
+  {
    "path": "config/firstperson.json",
    "size": 593,
    "sha1": "55267bb6ab68f555c50522997ff88d3dae99df15"

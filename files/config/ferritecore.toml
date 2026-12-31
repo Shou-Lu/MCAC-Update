@@ -1,0 +1,17 @@
+﻿# FerriteCore 配置 (内存优化)
+# 参见: https://modrinth.com/mod/ferrite-core
+
+# 内存优化
+memory {
+    # 启用内存优化
+    enabled = true
+    # 优化模型加载
+    optimize_models = true
+    # 优化纹理图集
+    optimize_atlas = true
+    # 启用对象复用
+    reuse_objects = true
+}
+
+# 调试
+debug = false

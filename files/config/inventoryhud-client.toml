@@ -1,0 +1,144 @@
+
+# Settings for Inventory HUD
+[inventoryhud]
+	# Inventory HUD mini mode
+	invMini = false
+	# Inventory HUD vertical mode
+	invVert = false
+	# Inventory HUD alpha (0=透明, 100=不透明)
+	# Range: 0 ~ 100
+	invAlpha = 85
+	# Toggle on by default
+	byDefault = true
+	# Animate recently picked up items
+	animatedInv = true
+	# Hide background if inventory is empty
+	hideBackground = true
+	# Show Inventory HUD when debug menu is open
+	invWithDebug = true
+
+# Settings for ArmorStatus HUD
+[armorhud]
+	# Is Armor Damage HUD enabled
+	ArmorDamage = true
+	# Hide if durability is above this (in percentage):
+	# Range: 0 ~ 100
+	armAbove = 100
+	# Show/Hide armor
+	showArmor = true
+	showMain = true
+	showOff = true
+	showArrows = true
+	showInv = true
+	# Armor HUD durability view (PERCENTAGE, DAMAGE, DAMAGE LEFT)
+	# Allowed Values: PERCENTAGE, DAMAGE, DAMAGE_LEFT, OFF
+	armView = "PERCENTAGE"
+	# Show item durability bar
+	armBars = true
+	# Move all items at once or each one
+	moveAll = true
+	# Show/Hide empty slot icon
+	showEmpty = false
+	# Show overall count of items in main/off hand
+	showCount = true
+	# ArmorHUD scale in persentage from 50 to 150
+	# Range: 50 ~ 150
+	armScale = 90
+	# Show Armor HUD when debug menu is open
+	armWithDebug = true
+	# Show arrows count when no weapon in your hands
+	showArrowsWithoutWeapon = true
+
+# Settings for Potions HUD
+[potionshud]
+	# Is Potions HUD enabled
+	Potions = true
+	# Potion HUD alpha
+	# Range: 0 ~ 100
+	potAlpha = 90
+	# Potion HUD gap
+	# Range: -5 ~ 5
+	potGap = 2
+	# Potion HUD mini mode
+	potMini = false
+	# Potion HUD horizontal mode
+	potHor = false
+	# Full bar duration
+	# Range: > 1
+	barDuration = 300
+	# Show hidden effects
+	showHiddenEffects = true
+	# Disable icons for effects in this list
+	effectsBlackList = []
+	# Show Potion HUD when debug menu is open
+	potWithDebug = true
+	# Show all levels of effects
+	potionLevels = true
+
+# Positions - 避免重叠：左上=药水，右上=护甲/装备，中下=物品栏，左中=坐标
+[positions]
+	# Inventory HUD - 屏幕底部中央
+	invValign = "BOTTOM"
+	invHalign = "MIDDLE"
+	xPos = 0
+	yPos = 90
+
+	# Armor HUD - 右侧中上
+	armValign = "TOP"
+	armHalign = "RIGHT"
+	xArmPos = -40
+	yArmPos = 40
+
+	# Potion HUD - 左侧顶部（贴着屏幕边缘）
+	potValign = "TOP"
+	potHalign = "LEFT"
+	xPotionPos = 20
+	yPotionPos = 20
+
+	# Helmet
+	helmPosX = 103
+	helmPosY = 54
+	# Chestplate
+	chestPosX = 103
+	chestPosY = 37
+	# Leggings
+	legPosX = -103
+	legPosY = 54
+	# Boots
+	bootPosX = -103
+	bootPosY = 37
+	# MainHand
+	mainPosX = 103
+	mainPosY = 71
+	# OffHand
+	offPosX = -103
+	offPosY = 71
+	# Arrows
+	arrPosX = 103
+	arrPosY = 20
+	# InvIcon
+	invPosX = -103
+	invPosY = 20
+
+	# Alignments
+	helmHal = "MIDDLE"
+	helmVal = "BOTTOM"
+	chestHal = "MIDDLE"
+	chestVal = "BOTTOM"
+	legHal = "MIDDLE"
+	legVal = "BOTTOM"
+	bootHal = "MIDDLE"
+	bootVal = "BOTTOM"
+	mainHal = "MIDDLE"
+	mainVal = "BOTTOM"
+	offHal = "MIDDLE"
+	offVal = "BOTTOM"
+	arrHal = "MIDDLE"
+	arrVal = "BOTTOM"
+	invHal = "MIDDLE"
+	invVal = "BOTTOM"
+
+# Notification settings
+[notification]
+	lastNotifiedVersion = "1.7.1"
+	keepNotifying = true

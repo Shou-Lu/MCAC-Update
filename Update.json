@@ -2609,6 +2609,11 @@
    "sha1": "fa834f140bf7dce7b67c29b46cb531f4309d3209"
   },
   {
+   "path": "mods/canary-mc1.20.1-0.3.3.jar",
+   "size": 594191,
+   "sha1": "898abd9e337ef1c677ce93f5589497a09c7e9850"
+  },
+  {
    "path": "mods/carbon-1.20.1.11.jar",
    "size": 336947,
    "sha1": "59c8563759bd07b1f3c7a5629a0484e3091086e9"

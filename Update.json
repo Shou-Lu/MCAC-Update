@@ -33,7 +33,7 @@
    "target": "mods/mcef-libraries",
    "note": "MCEF/JCEF 本地库离线包(分片); 缺失或损坏时更新器自动下载拼接解压(补丁包 McefOfflineMixin 依赖它)"
   },
-  "patchPackJar": "mods/MCAC MDUI-PFU.jar",
+  "patchPackJar": "mods/MCAC-MDUI.jar",
   "configZip": {
    "path": "addons/config.zip",
    "size": 33819474,
@@ -41,9 +41,9 @@
    "note": "config 分类打包(zip); 更新器与单文件下载同时进行, 谁先完成用谁"
   },
   "selfUpdate": {
-   "path": "addons/MCAC MDUI-PFU.jar",
-   "size": 83653,
-   "sha1": "bc087aa9806bda2b7fd6a74737bc95dd5837a345",
+   "path": "addons/MCAC-MDUI.jar",
+   "size": 83958,
+   "sha1": "5eeb667fda29c1618250f45752f09670ca284679",
    "note": "更新器自更新: 客户端 jar 的 sha1 与此不同时下载, 下次启动并存后自动清理旧代"
   }
  },

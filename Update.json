@@ -1600,8 +1600,8 @@
   },
   {
    "path": "config/statuseffectbars-client.toml",
-   "size": 2960,
-   "sha1": "7100d9ec8df2169885cd8c156f2138171e7a87fe"
+   "size": 2989,
+   "sha1": "4290a85c0853199839b09dd19c56e5c5d37657ec"
   },
   {
    "path": "config/swordblockingmechanics-client.toml",

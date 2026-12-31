@@ -1,0 +1,12 @@
+﻿# Chunky 配置 (预生成工具)
+# 参见: https://modrinth.com/mod/chunky
+
+# 预生成设置
+pregeneration {
+    # 默认半径
+    default_radius = 5000
+    # 每任务区块数
+    chunks_per_task = 1000
+    # 并行任务数
+    parallel_tasks = 2
+}

@@ -2714,6 +2714,11 @@
    "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f"
   },
   {
+   "path": "mods/entity_model_features-3.3.17-1.20.1-forge.jar",
+   "size": 865006,
+   "sha1": "7bb3c5780219f885f7ba0663dac440d5b58af062"
+  },
+  {
    "path": "mods/fabric-api-0.92.6+1.11.15+1.20.1.jar",
    "size": 3065833,
    "sha1": "a37689ff8da8a32f82304ea4a1011873bb4c7eca"

@@ -464,6 +464,11 @@
    "sha1": "0e16bfe22cb29c0f2b5597ba5d7b7a66dc61aea1"
   },
   {
+   "path": "config/chunky.toml",
+   "size": 259,
+   "sha1": "f25bcbfb99cf247b3ef008bdbfaa9426f7cb85a7"
+  },
+  {
    "path": "config/clumps.toml",
    "size": 245,
    "sha1": "59adaa95e6a2d30f0b5d9559f8436ca784a3b7e0"

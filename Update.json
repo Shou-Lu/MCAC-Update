@@ -339,6 +339,11 @@
    "sha1": "7642ca2c4f446adea6059cf9baa61ac056f6ca70"
   },
   {
+   "path": "config/alternatecurrent.toml",
+   "size": 272,
+   "sha1": "3f149ae3020c21082aa07046286e6d58f1f6e55d"
+  },
+  {
    "path": "config/appleskin-client.toml",
    "size": 1361,
    "sha1": "01ddb88e420140c33e4cfc0c105edd6e40a5f2c7"

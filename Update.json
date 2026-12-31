@@ -42,8 +42,8 @@
   },
   "selfUpdate": {
    "path": "addons/MCAC MDUI-PFU.jar",
-   "size": 81796,
-   "sha1": "012d09b1f30c71971c73c89097e8b26a4bab56ba",
+   "size": 82605,
+   "sha1": "ae116fcc7a10fc661fb0ae2983de3eefcc0643d5",
    "note": "更新器自更新: 客户端 jar 的 sha1 与此不同时下载, 下次启动并存后自动清理旧代"
   }
  },

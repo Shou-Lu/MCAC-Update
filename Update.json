@@ -1609,6 +1609,11 @@
    "sha1": "33b6644f61573b11848cde9419529737418e0207"
   },
   {
+   "path": "config/starlight.toml",
+   "size": 431,
+   "sha1": "27c3bc142039ca26ef0c098938913b94cb1ebe02"
+  },
+  {
    "path": "config/statuseffectbars-client.toml",
    "size": 2989,
    "sha1": "4290a85c0853199839b09dd19c56e5c5d37657ec"

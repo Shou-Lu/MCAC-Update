@@ -1,0 +1,12 @@
+﻿# Alternate Current 配置 (红石优化)
+# 参见: https://modrinth.com/mod/alternate-current
+
+# 红石优化
+redstone {
+    # 启用优化
+    enabled = true
+    # 只计算变化的红石信号
+    only_changed = true
+    # 最大更新深度
+    max_depth = 256
+}

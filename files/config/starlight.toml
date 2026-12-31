@@ -1,0 +1,20 @@
+﻿# Starlight 配置 (光照引擎重写)
+# 参见: https://modrinth.com/mod/starlight-forge
+
+# 光照引擎设置
+light_engine {
+    # 启用多线程光照计算
+    multithreaded = true
+    # 增量更新
+    incremental = true
+    # 光照传播优化
+    propagation_optimization = true
+}
+
+# 性能调优
+performance {
+    # 最大光照更新/帧
+    max_updates_per_frame = 1000
+    # 队列大小
+    queue_size = 4096
+}

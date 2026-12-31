@@ -2924,11 +2924,6 @@
    "sha1": "12bd5034c7591cf2c2d4344067c66b67a3d379c7"
   },
   {
-   "path": "servers.dat",
-   "size": 21951,
-   "sha1": "491ae4dab22eb760d300ec22e8b4493c01f83bdb"
-  },
-  {
    "path": "options.txt",
    "size": 16014,
    "sha1": "a0e022b10606566b5dced6d4a67ece662487a43f"

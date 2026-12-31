@@ -1469,6 +1469,11 @@
    "sha1": "ea41ebf00fcfb3e4ae394596ba2ca9f4da06687b"
   },
   {
+   "path": "config/radium.toml",
+   "size": 481,
+   "sha1": "86df8dc263bf03fd3599d0a6eb8b0cd8cabee33f"
+  },
+  {
    "path": "config/railways-client.toml",
    "size": 1979,
    "sha1": "18179635e82a97210ca9925106808987e6c37236"

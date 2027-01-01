@@ -1650,8 +1650,8 @@
   },
   {
    "path": "config/statuseffectbars-client.toml",
-   "size": 2989,
-   "sha1": "4290a85c0853199839b09dd19c56e5c5d37657ec"
+   "size": 2960,
+   "sha1": "9eff3beef14de81257403bb6ef155126af0a9197"
   },
   {
    "path": "config/swordblockingmechanics-client.toml",

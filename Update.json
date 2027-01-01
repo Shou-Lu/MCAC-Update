@@ -404,6 +404,11 @@
    "sha1": "3c389c6e4f50199bec067b8b83c3ed59321cb675"
   },
   {
+   "path": "config/canary.properties",
+   "size": 3129,
+   "sha1": "6c910f5aba96415544d517f132c0cd7a796596a8"
+  },
+  {
    "path": "config/canary.toml",
    "size": 436,
    "sha1": "f035f021a71e5e5924ec524ee151c43c4040c0f3"

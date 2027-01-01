@@ -1530,8 +1530,8 @@
   },
   {
    "path": "config/renderpulse-client.toml",
-   "size": 3944,
-   "sha1": "be50c9500affc14cf0f399fb6276ebb8cab4ee24"
+   "size": 3945,
+   "sha1": "9b607e03f6a8a867426666ec4073630e6a63eb26"
   },
   {
    "path": "config/respackopts/_respackopts.conf",

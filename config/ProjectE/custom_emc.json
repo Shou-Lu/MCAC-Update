@@ -1,4 +1,1737 @@
 {
-  "entries": [],
-  "__comment": "Use the in-game commands to edit this file"
+ "entries": [
+  {
+   "item": "farmersdelight:apple_cider",
+   "emc": 128
+  },
+  {
+   "item": "farmersdelight:apple_pie",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:apple_pie_slice",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:bacon",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:bacon_and_eggs",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:bacon_sandwich",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:baked_cod_stew",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:bamboo_basket",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:bamboo_cabinet",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:barbecue_stick",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:beef_patty",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:beef_stew",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:bone_broth",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:brown_mushroom_colony",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:cabbage",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:cabbage_leaf",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:cabbage_rolls",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:cabbage_seeds",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:cake_slice",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:cherry_cabinet",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:chicken_cuts",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:chicken_sandwich",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:chicken_soup",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:chocolate_pie",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:chocolate_pie_slice",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:cod_roll",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:cod_slice",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:cooked_bacon",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:cooked_chicken_cuts",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:cooked_cod_slice",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:cooked_mutton_chops",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:cooked_rice",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:cooked_salmon_slice",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:debug_pumpkin_pie",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:dumplings",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:egg_sandwich",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:fish_stew",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:fried_egg",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:fried_rice",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:fruit_salad",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:full_tatami_mat",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:gleaming_salad",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:gleaming_salad_block",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:glow_berry_custard",
+   "emc": 128
+  },
+  {
+   "item": "farmersdelight:grilled_salmon",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:half_tatami_mat",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:hamburger",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:honey_cookie",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:honey_glazed_ham",
+   "emc": 128
+  },
+  {
+   "item": "farmersdelight:honey_glazed_ham_block",
+   "emc": 128
+  },
+  {
+   "item": "farmersdelight:hot_cocoa",
+   "emc": 128
+  },
+  {
+   "item": "farmersdelight:kelp_roll",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:kelp_roll_slice",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:melon_juice",
+   "emc": 128
+  },
+  {
+   "item": "farmersdelight:melon_popsicle",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:milk_bottle",
+   "emc": 128
+  },
+  {
+   "item": "farmersdelight:minced_beef",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:mixed_salad",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:mushroom_rice",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:mutton_chops",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:mutton_wrap",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:nether_salad",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:noodle_soup",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:onion",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:onion_soup",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:pasta_with_meatballs",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:pasta_with_mutton_chop",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:pie_crust",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:pumpkin_pie_slice",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:pumpkin_slice",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:pumpkin_soup",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:ratatouille",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:raw_pasta",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:red_mushroom_colony",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:rice",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:rice_bag",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:rice_bale",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:rice_panicle",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:rice_roll_medley_block",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:roast_chicken",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:roast_chicken_block",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:roasted_mutton_chops",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:rotten_tomato",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:salmon_roll",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:salmon_slice",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:sandy_shrub",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:shepherds_pie",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:shepherds_pie_block",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:skillet",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:squid_ink_pasta",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:steak_and_potatoes",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:stuffed_potato",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:stuffed_pumpkin",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:stuffed_pumpkin_block",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:sweet_berry_cheesecake",
+   "emc": 128
+  },
+  {
+   "item": "farmersdelight:sweet_berry_cheesecake_slice",
+   "emc": 128
+  },
+  {
+   "item": "farmersdelight:sweet_berry_cookie",
+   "emc": 128
+  },
+  {
+   "item": "farmersdelight:tatami",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:tomato",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:tomato_sauce",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:tomato_seeds",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:tree_bark",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:vegetable_noodles",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:vegetable_soup",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:wheat_dough",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:wild_beetroots",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:wild_cabbages",
+   "emc": 64
+  },
+  {
+   "item": "farmersdelight:wild_carrots",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:wild_onions",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:wild_potatoes",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:wild_rice",
+   "emc": 32
+  },
+  {
+   "item": "farmersdelight:wild_tomatoes",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_bloodwine:blood_brandy",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_bloodwine:blood_carignan",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_bloodwine:blood_champagne",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_bloodwine:blood_grape_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_bloodwine:blood_sakura_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_bloodwine:blood_vodka",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_bloodwine:blood_whiskey",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_bloodwine:courtyard_blood_brew",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_bloodwine:eternal_night_crimson",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_bloodwine:hunter_drink",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_bloodwine:sinmark_crimson",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_cookery:apple_platter",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:bamboo_tube_rice",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:baozi",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:baozi_plate",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:barley_tea",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_cookery:beef_meatball_soup",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:beef_noodle",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:berry_platter",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_cookery:biluochun",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_cookery:blaze_lamb_chop",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:borscht",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:braised_beef",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:braised_beef_rice_bowl",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:braised_beef_with_potatoes",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:braised_pork_ribs",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:candied_potato",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:chicken_and_mushroom_stew",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:chili_ristra",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:chili_seed",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:chorus_fried_egg",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:chorus_fruit_platter",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:cold_cut_ham_slices",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:cold_cut_ham_slices_block",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:cold_roasted_meat",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:cold_style_sashimi",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:cooked_cow_offal",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:cooked_cut_small_meats",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:cooked_lamb_chops",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:cooked_meatball",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:cooked_pork_belly",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:cooked_rice",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:crystal_lamb_chop",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:dark_cuisine",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:desert_style_sashimi",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:dongpo_pork",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:donkey_burger",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:dough_drop_soup",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:dumpling",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:egg",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:egg_fried_rice",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:empty_cup",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_cookery:end_style_sashimi",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:farmer_boots",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:fearsome_thick_soup",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:fish_flavored_shredded_pork",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:fish_flavored_shredded_pork_rice_bowl",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:flour",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:flower_tea",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_cookery:fondant_pie",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:fondant_spider_eye",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:four_joy_meatball_soup",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:fried_caterpillar",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:fried_egg",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:fried_spring_roll",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:frost_lamb_chop",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:fruit_basket",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:golden_salad",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:green_chili",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:honey",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:hot_dry_noodles",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:hui_noodle",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:kitchen_shovel",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:kitchen_shovel_has_oil",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:kitchen_shovel_no_oil",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:laba_congee",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:lamb_and_radish_soup",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:lettuce",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:lettuce_seed",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:mantou",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:meat_pie",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:nether_style_sashimi",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:numbing_spicy_chicken",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:oil",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:oil_block",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:oil_in_millstone",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:oil_splashed_fish",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:oolong",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_cookery:pork_bone_soup",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:pufferfish_soup",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:qingtuan",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:qingtuan_plate",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:raw_bamboo_tube_rice",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:raw_cow_offal",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:raw_cut_small_meats",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:raw_dough",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:raw_dough_0",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:raw_dough_1",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:raw_dough_2",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:raw_dough_3",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:raw_dough_4",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:raw_lamb_chops",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:raw_meatball",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:raw_noodles",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:raw_pork_belly",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:raw_zongzi",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:red_chili",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:rice",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:rice_panicle",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:samsa",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:sashimi",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:scramble_egg_with_tomatoes",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:scramble_egg_with_tomatoes_rice_bowl",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:seafood_miso_soup",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:shawarma_spit",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:shengjian_mantou",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:shengjian_mantou_plate",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:slime_ball_meal",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:spicy_blood_stew",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:spicy_chicken",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:spicy_rabbit_head",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:stargazy_pie",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:steamer",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:sticky_candy",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:sticky_candy_plate",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:sticky_rice_cake",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:sticky_rice_cake_plate",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers_rice_bowl",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:stockpot",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:stockpot_lid",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:strung_mushrooms",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:stuffed_dough_food",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:stuffed_tiger_skin_pepper",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_cookery:suspicious_stir_fry",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:sweet_and_sour_ender_pearls",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:sweet_and_sour_pork",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:sweet_and_sour_pork_rice_bowl",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:teapot",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_cookery:tieguanyin",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_cookery:tomato",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:tomato_platter",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:tomato_seed",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:transmutation_lunch_bag",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:tundra_style_sashimi",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:udon_noodle",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:watermelon_platter",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:wild_mushroom_rabbit_soup",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:wild_rice",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_cookery:zongzi",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_cookery:zongzi_plate",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_dim_wine:abyssal_porter",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:beeswax_honey_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:black_bone_lafite",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:blaze_martell",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:carbocretin_powder",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_dim_wine:cave_glowbrew",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:chorus_cognac",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_dim_wine:colossal_fragment",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_dim_wine:crimson_crescendo",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:crimson_grape",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_dim_wine:crimson_grape_juice_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:crimson_grapevine",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_dim_wine:divine_embryo_port",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:divine_offering_brew",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:draconic_blood_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:dragons_breath_brandy",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:dreamfruit",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_dim_wine:dreamfruit_juice_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:druids_secret_brew",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:enchanted_berry_juice_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:ethereal_noble",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:fanta",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:forgotten_margarita",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:frostheart_fruit",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_dim_wine:frostheart_fruit_juice_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:giants_hymn",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:gingerbread_warmer",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:gravitite_drunk",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:healing_elixir",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:honeythorn_mead",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:hop",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:hop_seed",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:magma_royal_salute",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:mead_essence",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:mead_essence_depleted",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:mod_logo",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:moorglow_birds_song",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:pepsi",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:pollen_nectar",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:royal_honey_brew",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:silent_sherry",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:snakeskin_liqueur",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:sprite",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:stagcall_monsoon",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:sweet_crystal_honey",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_dim_wine:swet_fizz",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:torchberries_juice_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:warped_grape",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_dim_wine:warped_grape_juice_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_dim_wine:warped_grapevine",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:apple_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:apple_cider",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:bayberry_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:bayberry_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:blueberry_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:blueberry_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:cactus_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:cranberry_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:cranberry_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:durian_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:durian_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:fig_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:fig_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:glowberry_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:hamimelon_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:hamimelon_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:hawberry_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:hawberry_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:kiwi_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:kiwi_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:lemon_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:lemon_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:lychee_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:lychee_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:mango_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:mango_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:mangosteen_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:mangosteen_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:orange_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:orange_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:peach_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:peach_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:pear_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:pear_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:persimmon_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:persimmon_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:pineapple_bucket",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:pineapple_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_fruit_brew:tequila",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:allium_garden",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_tavern:bar_cabinet",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:bloody_mary",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:brandy",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:carignan",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:cellar_cabinet",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:champagne",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:depth_charge",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_tavern:empty_glassware",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:glowflower_brew",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:godfather",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:gold_grape",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_tavern:grape",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_tavern:grapevine",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_tavern:grasshopper",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:green_grape",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_tavern:honey_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:ice_grape",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_tavern:ice_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:madame_shexiang",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:mojito",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:molotov",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:mystery_cocktail",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:nether_special",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:plum_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:polaris_sweet_white",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:pressing_tub",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_tavern:red_queen",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:riesling_dry_white",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_tavern:rum",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:sakura_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:sauvignon_blanc_dry_white",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_tavern:screwdriver",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:sculk_special",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:sherry",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:signature_cocktail",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:sunset_glow",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:sweet_berry_wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:vinegar",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_tavern:vodka",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:watermelon_juice",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:whiskey",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:white_lady",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_tavern:wine",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_twilight:pochi_pudding",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:absolut_vodka",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:around_the_world",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:bacardi_carta_blanca",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:bamboo_leaf_green_liquor",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_world_liquor:birch_bar_cabinet",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:birch_cellar_cabinet",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:bombay_sapphire_gin",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:cherry_bar_cabinet",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:cherry_cellar_cabinet",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:cola",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:cool_tea",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:cosmopolitan",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:dark_oak_bar_cabinet",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:dark_oak_cellar_cabinet",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:dassai",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:ice_tea",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:jack_daniel",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:jerk",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:johnnie_walker",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:kwas_chlebowy",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:lafite_1982",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:long_island_iced_tea",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:maotai",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:oak_bar_cabinet",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:oak_cellar_cabinet",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:pina_colada",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:pine_colada",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_world_liquor:shrimp_cocktail",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:skyy_vodka",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:smirnoff_red_vodka",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:sour_plum",
+   "emc": 64
+  },
+  {
+   "item": "kaleidoscope_world_liquor:spiryt_vodka",
+   "emc": 32
+  },
+  {
+   "item": "kaleidoscope_world_liquor:spruce_bar_cabinet",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:spruce_cellar_cabinet",
+   "emc": 128
+  },
+  {
+   "item": "kaleidoscope_world_liquor:strongbow",
+   "emc": 128
+  },
+  {
+   "item": "smc:ice_tea",
+   "emc": 128
+  }
+ ],
+ "__comment": "MCAC: 森罗酒馆/食堂/农夫乐事 食材 EMC (生食材32/料理64/酒饮128)"
 }

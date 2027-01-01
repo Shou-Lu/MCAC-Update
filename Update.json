@@ -1466,7 +1466,7 @@
   {
    "path": "config/packetfixer.properties",
    "size": 488,
-   "sha1": "063540b2ada85626ae727b5f5cea13fad8ae0b21"
+   "sha1": "105a3d627ccf5e9263596d21ebe19e9e47f36661"
   },
   {
    "path": "config/particle_core_config.toml",

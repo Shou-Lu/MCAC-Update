@@ -1014,6 +1014,11 @@
    "sha1": "1fb16d44a7ac2273a078a7f02033f8b57845bb98"
   },
   {
+   "path": "config/fpsreducer/fpsreducer-client.toml",
+   "size": 3351,
+   "sha1": "4c8ede9991dac82730d7d4bf4c007deb36012b20"
+  },
+  {
    "path": "config/fruitsdelight-common.toml",
    "size": 933,
    "sha1": "bafd5dd9db9919d2ae5989df4c7a4f133cfa45fe"

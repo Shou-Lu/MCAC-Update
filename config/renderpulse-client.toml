@@ -4,7 +4,7 @@
 	masterEnabled = true
 	#Allowed Values: BALANCED, ULTRA, OFF
 	activePreset = "BALANCED"
-	showProfilerHud = true
+	showProfilerHud = false
 
 [block_entity_culling]
 	enableBerLodCulling = true

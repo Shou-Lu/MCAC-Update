@@ -396,8 +396,8 @@
   },
   {
    "path": "config/betterf3.toml",
-   "size": 2914,
-   "sha1": "fdf7574383cd56e354c182a4f54924a8a681f648"
+   "size": 2880,
+   "sha1": "eaf09b4e0eb7060d2c96fff52ba36ee50f66fe84"
   },
   {
    "path": "config/betterpingdisplay-client.toml",

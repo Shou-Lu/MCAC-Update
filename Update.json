@@ -42,8 +42,8 @@
   },
   "selfUpdate": {
    "path": "addons/MCAC-MDUI.jar",
-   "size": 85270,
-   "sha1": "bf5c5a672e9c578e38c7f78273a2c0686af3a2c4",
+   "size": 85325,
+   "sha1": "3ba8d2d5690469c8190725ab928b54a29a6d825f",
    "note": "更新器自更新: 客户端 jar 的 sha1 与此不同时下载, 下次启动并存后自动清理旧代"
   }
  },

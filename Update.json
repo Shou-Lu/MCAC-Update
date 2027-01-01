@@ -2994,6 +2994,11 @@
    "sha1": "1d9335de781b13c860a3789c1ff42d2bffadaf7b"
   },
   {
+   "path": "servers.dat",
+   "size": 21927,
+   "sha1": "dde8c591d13417483ffb847a6a45f1eec7431247"
+  },
+  {
    "path": "shaderpacks/BSL_v8.4.zip",
    "size": 1105442,
    "sha1": "ee9a262f6f284e581dd946644704d299d1f735d5"

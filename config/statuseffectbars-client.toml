@@ -52,10 +52,10 @@
 		[layout.hud.shape]
 			#Thickness of the bar in pixels
 			#Range: 1 ~ 10
-			thickness = 1
+			thickness = 3
 			#Padding along the bar's main axis
 			#Range: 0 ~ 20
-			collinearPadding = 3
+			collinearPadding = 4
 
 		[layout.hud.fineTuning]
 			#Offset along the bar's main axis
@@ -63,7 +63,7 @@
 			collinearOffset = 0
 			#Offset perpendicular to the bar
 			#Range: -50 ~ 50
-			orthogonalOffset = 2
+			orthogonalOffset = 4
 
 	[layout.inventory]
 		#Enable status effect bars in inventory
@@ -80,10 +80,10 @@
 		[layout.inventory.shape]
 			#Thickness of the bar in pixels
 			#Range: 1 ~ 10
-			thickness = 1
+			thickness = 3
 			#Padding along the bar's main axis
 			#Range: 0 ~ 20
-			collinearPadding = 4
+			collinearPadding = 5
 
 		[layout.inventory.fineTuning]
 			#Offset along the bar's main axis
@@ -91,5 +91,5 @@
 			collinearOffset = 0
 			#Offset perpendicular to the bar
 			#Range: -50 ~ 50
-			orthogonalOffset = 3
+			orthogonalOffset = 4
 

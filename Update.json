@@ -357,7 +357,7 @@
   {
    "path": "config/asyncparticles/asyncparticles-mixin.properties",
    "size": 2141,
-   "sha1": "577bf2a7c910d41624a3bda61ead704f59e7f27e"
+   "sha1": "6fa892788736e9a657506926eec38713917b1d6d"
   },
   {
    "path": "config/asyncparticles/asyncparticles.json",
@@ -407,7 +407,7 @@
   {
    "path": "config/c2me.toml",
    "size": 6478,
-   "sha1": "a149b84047a848642f44ecb26d99e5f201ce3c18"
+   "sha1": "fe503cef60faed9ef4d0a552b7cf32a972f40817"
   },
   {
    "path": "config/canary.properties",
@@ -706,8 +706,8 @@
   },
   {
    "path": "config/easytier_go/configs/MCAC-Server.toml",
-   "size": 531,
-   "sha1": "0f7f63610ed48d613fe6f68f2a1953da0bf9c9ce"
+   "size": 554,
+   "sha1": "1bb677ad553c46132b0825b3f9336f452ae1e0d3"
   },
   {
    "path": "config/embeddium-fingerprint.json",
@@ -802,7 +802,7 @@
   {
    "path": "config/fabric/indigo-renderer.properties",
    "size": 290,
-   "sha1": "4298f7debadb0e7098be156c567fa4c32fb46eb3"
+   "sha1": "0164f07ac66023734ffd88e7afdd642fe3732c20"
   },
   {
    "path": "config/fabricskyboxes-config.json",
@@ -951,8 +951,8 @@
   },
   {
    "path": "config/forgematica/forgematica_[2409_8a55_3a31_1210_fa32_e4ff_fe88_cfba]_25565_dim_minecraft_overworld.json",
-   "size": 739,
-   "sha1": "1858756c48073bed3a667e1fef3a3cbc46dc5561"
+   "size": 740,
+   "sha1": "3b3242cd68ef810656539146282d8509b116bcb3"
   },
   {
    "path": "config/forgematica/forgematica_[2409_8a55_3a31_1210_fe2d_41d3_2315_5bcd]_25565.json",
@@ -1457,7 +1457,7 @@
   {
    "path": "config/oculus.properties",
    "size": 271,
-   "sha1": "4eab0ba8f0b4a46608bfbea19603dfaccb39a6e2"
+   "sha1": "9f39c1ddfb2513270a8a96e06b201784d72e8ab3"
   },
   {
    "path": "config/overloadedarmorbar-client.toml",
@@ -1467,7 +1467,7 @@
   {
    "path": "config/packetfixer.properties",
    "size": 488,
-   "sha1": "105a3d627ccf5e9263596d21ebe19e9e47f36661"
+   "sha1": "095238ff15e35f2f37fd08f0178134d33be442d2"
   },
   {
    "path": "config/particle_core_config.toml",
@@ -1892,7 +1892,7 @@
   {
    "path": "config/zfastnoise.mixin.properties",
    "size": 80,
-   "sha1": "dc2f71434149ea7a4a0880e7aa9132b80ab21d5a"
+   "sha1": "18dc06ffc7418c21618a607d37925555f6942edb"
   },
   {
    "path": "config/zombieawareness/ClientConfig.toml",
@@ -2981,8 +2981,8 @@
   },
   {
    "path": "options.txt",
-   "size": 15904,
-   "sha1": "1ccb82133628f7bd6178d85dba4540b0dae5712d"
+   "size": 16276,
+   "sha1": "f993a344ec609e0c66efb3da849d8ec4a69ebca1"
   },
   {
    "path": "servers.dat",

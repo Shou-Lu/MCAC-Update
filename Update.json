@@ -2985,11 +2985,6 @@
    "sha1": "1ccb82133628f7bd6178d85dba4540b0dae5712d"
   },
   {
-   "path": "resourcepacks/MCAC Server modpack.zip",
-   "size": 29628306,
-   "sha1": "ca14274cbbcbf3a42978cbb677905d01567c85c5"
-  },
-  {
    "path": "servers.dat",
    "size": 21927,
    "sha1": "dde8c591d13417483ffb847a6a45f1eec7431247"

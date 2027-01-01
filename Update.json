@@ -1891,7 +1891,7 @@
   {
    "path": "config/zfastnoise.mixin.properties",
    "size": 80,
-   "sha1": "bd533cbe1f132e1dac95e647d8d761d0ad7f43b6"
+   "sha1": "dc2f71434149ea7a4a0880e7aa9132b80ab21d5a"
   },
   {
    "path": "config/zombieawareness/ClientConfig.toml",

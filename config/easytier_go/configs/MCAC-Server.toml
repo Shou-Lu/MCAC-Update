@@ -1,6 +1,6 @@
 # easytier-forge config
 # network_name = MCAC-Server
-# generated    = 2026-12-12T14:10:07.352739800Z
+# generated    = 2027-01-01T10:48:54.177287900Z
 instance_name = "MCAC-Server"
 instance_id = "b9e19931-ea4d-4755-8799-97fa58e09034"
 dhcp = true
@@ -16,7 +16,7 @@ network_name = "MCAC-Server"
 network_secret = "Minecraft_create-and-changed"
 
 [[peer]]
-uri = "tcp://183.230.36.171:11010"
+uri = "tcp://[2409:8a55:3a31:1210:fa32:e4ff:fe88:cfba]:11010"
 
 [flags]
 no_tun = true

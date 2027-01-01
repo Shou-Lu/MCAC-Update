@@ -706,8 +706,8 @@
   },
   {
    "path": "config/easytier_go/configs/MCAC-Server.toml",
-   "size": 504,
-   "sha1": "c5bd083e08d6794732f1c48c584ef711fde08b74"
+   "size": 531,
+   "sha1": "0f7f63610ed48d613fe6f68f2a1953da0bf9c9ce"
   },
   {
    "path": "config/embeddium-fingerprint.json",

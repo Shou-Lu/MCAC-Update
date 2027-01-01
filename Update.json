@@ -296,8 +296,8 @@
   },
   {
    "path": "config/ProjectE/custom_emc.json",
-   "size": 80,
-   "sha1": "55752ddc59cf1ad412a32a9610fe63de20e8aa96"
+   "size": 31025,
+   "sha1": "644ebe1deb3e2f85af542b6be4e74d82c80c3a9c"
   },
   {
    "path": "config/ProjectE/mapping.toml",

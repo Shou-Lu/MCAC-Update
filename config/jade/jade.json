@@ -1,12 +1,12 @@
 {
   "general": {
     "debug": false,
-    "itemModNameTooltip": false,
+    "itemModNameTooltip": true,
     "bossBarOverlapMode": "PUSH_DOWN",
     "builtinCamouflage": true,
     "ttsMode": "PRESS",
     "fluidMode": "ANY",
-    "reachDistance": 0.0,
+    "reachDistance": 6.0,
     "displayEntities": true,
     "displayBosses": true,
     "displayMode": "TOGGLE",
@@ -20,22 +20,22 @@
     "previewOverlay": true
   },
   "overlay": {
-    "alpha": 0.7,
+    "alpha": 0.85,
     "iconMode": "TOP",
     "animation": true,
-    "disappearingDelay": 0.0,
+    "disappearingDelay": 0.2,
     "overlaySquare": true,
     "flipMainHand": false,
-    "autoScaleThreshold": 0.4,
-    "overlayPosY": 1.0,
-    "overlayScale": 1.0,
+    "autoScaleThreshold": 0.35,
+    "overlayPosY": 0.85,
+    "overlayScale": 0.95,
     "overlayAnchorX": 0.5,
-    "overlayAnchorY": 0.0,
+    "overlayAnchorY": 1.0,
     "activeTheme": "jade:create",
     "themesHash": -328442023,
     "overlayPosX": 0.5
   },
   "formatting": {
-    "modName": "§9§o%s"
+    "modName": "§7§o%s"
   }
 }

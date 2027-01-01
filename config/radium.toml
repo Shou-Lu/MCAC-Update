@@ -1,0 +1,24 @@
+﻿# Radium 配置 (Lithium 的 Forge 移植版)
+# 参见: https://modrinth.com/mod/radium
+
+# 通用优化
+optimizations {
+    # 实体 AI 优化
+    entity_ai = true
+    # 实体碰撞检测优化
+    entity_collision = true
+    # 方块实体优化
+    block_entity = true
+    # 物理引擎优化
+    physics = true
+    # 世界生成优化
+    worldgen = true
+}
+
+# 内存优化
+memory {
+    # 启用内存优化
+    enabled = true
+    # 对象池大小
+    pool_size = 1024
+}

@@ -785,8 +785,8 @@
   },
   {
    "path": "config/entity_texture_features.json",
-   "size": 1421,
-   "sha1": "0c6f24de039524572d381135891103ff4f3c4930"
+   "size": 1452,
+   "sha1": "5fc3d7567c74811f362b997baa24dc25c2163b6e"
   },
   {
    "path": "config/entityculling.json",

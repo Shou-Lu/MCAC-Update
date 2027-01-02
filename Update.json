@@ -3035,5 +3035,11 @@
    "sha1": "9689915ec1a7215eb6060be2a08eaf3a09ebdbab"
   }
  ],
- "disable": []
+ "disable": [
+  {
+   "name": "[加速渲染] acceleratedrendering-1.0.14-1.20.1-alpha.jar",
+   "sha1": "4c38a700ea356ec1bb1f9eedab83d27342ac65d6",
+   "reason": "alpha 渲染模组与 Embeddium/Oculus 冲突，曾致渲染异常，统一禁用"
+  }
+ ]
 }

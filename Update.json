@@ -1,8 +1,8 @@
 {
  "version": 1,
- "pack_version": "V2.5",
+ "pack_version": "V2.6",
  "hot_update": false,
- "note": "MCAC modpack manifest (V2.5)",
+ "note": "MCAC modpack manifest (V2.6)",
  "obsolete": [
   "mods/MCAC-Update-1.0.0.jar",
   "mods/MCAC_Patch_pack.jar",

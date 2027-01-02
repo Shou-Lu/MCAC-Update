@@ -3035,11 +3035,5 @@
    "sha1": "9689915ec1a7215eb6060be2a08eaf3a09ebdbab"
   }
  ],
- "disable": [
-  {
-   "name": "mcac-disable-selftest.jar",
-   "sha1": "8ded887140847325a93a3feb477a191ce91e5481",
-   "reason": "自检用"
-  }
- ]
+ "disable": []
 }
